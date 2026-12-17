@@ -1,0 +1,44 @@
+{
+  "_id": "a25ttV3UIPS9waDi",
+  "name": "Pump Action Shotgun",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Shotgun",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "powerCost": 0,
+    "capacity": {
+      "value": 3,
+      "max": 3,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "2d10+20",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 0,
+    "handedness": "Two-Handed",
+    "properties": "Scatter, Reliable, Recoil 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!a25ttV3UIPS9waDi"
+}

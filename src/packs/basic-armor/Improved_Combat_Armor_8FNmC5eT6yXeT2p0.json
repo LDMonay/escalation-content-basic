@@ -1,0 +1,43 @@
+{
+  "_id": "8FNmC5eT6yXeT2p0",
+  "name": "Improved Combat Armor",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 300,
+    "bark": null,
+    "benefitsDescription": "",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 4
+      },
+      {
+        "armorType": "blunt",
+        "value": 6
+      },
+      {
+        "armorType": "slashing",
+        "value": 7
+      },
+      {
+        "armorType": "piercing",
+        "value": 5
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!8FNmC5eT6yXeT2p0"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "SBvVQH8B3Ucbhml5",
+  "name": "Jack of All Trades",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per mission, the unit may gain the use of any skill at level 1, for the duration of a scene or a combat.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!SBvVQH8B3Ucbhml5"
+}

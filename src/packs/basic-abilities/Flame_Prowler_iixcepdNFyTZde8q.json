@@ -1,0 +1,38 @@
+{
+  "_id": "iixcepdNFyTZde8q",
+  "name": "Flame Prowler",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You gain Partial concealment against attacks from units with Burn tokens.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Ghost — Gain Concealment instead.",
+        "pointCost": 200,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!iixcepdNFyTZde8q"
+}

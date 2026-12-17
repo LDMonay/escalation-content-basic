@@ -1,0 +1,44 @@
+{
+  "_id": "gaMzEMi8g1YEHrL1",
+  "name": "Antimaterial Rifle",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Sniper",
+    "ignoreCost": false,
+    "pointCost": 500,
+    "powerCost": 0,
+    "capacity": {
+      "value": 4,
+      "max": 4,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "1d12+40",
+    "armorMultiplier": 1,
+    "attackBonus": -4,
+    "armorPenetration": 12,
+    "handedness": "Two-Handed",
+    "properties": "Very Unstable 4, Recoil 5, Accurate 2",
+    "keyProperties": {
+      "recoil": 5
+    },
+    "range": 10,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!gaMzEMi8g1YEHrL1"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "3tFDpvYelFXB5B86",
+  "name": "Carabine",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "SMG",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "powerCost": 0,
+    "capacity": {
+      "value": 6,
+      "max": 6,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "2d8+12",
+    "armorMultiplier": 2,
+    "attackBonus": 1,
+    "armorPenetration": 3,
+    "handedness": "Two-Handed",
+    "properties": "Reliable, Recoil 2, Skirmish 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 6,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!3tFDpvYelFXB5B86"
+}

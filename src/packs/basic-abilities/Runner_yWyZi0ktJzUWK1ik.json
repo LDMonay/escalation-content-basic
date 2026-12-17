@@ -1,0 +1,71 @@
+{
+  "_id": "yWyZi0ktJzUWK1ik",
+  "name": "Runner",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Upon taking a second Movement action in a turn, you gain a Haste 2 token. If you do not have any Haste tokens, you gain 2 Haste 2 tokens instead.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "JqbagXe4u5OlGpPq",
+      "name": "Haste 2",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Speed by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknHaste00002"
+      },
+      "_key": "!items.effects!yWyZi0ktJzUWK1ik.JqbagXe4u5OlGpPq"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!yWyZi0ktJzUWK1ik"
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "GylqS3E4XJO4BraV",
+  "name": "Stitcher",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p>By spending 1 power, once per round as a free action, you gain an action that you can use solely for using or reloading Medical Gear.</p><p>Once per round, as a minor action, you may heal an adjacent ally for 10 HP. You must have both your hands free for this action to be used.</p>",
+    "tags": "Stim",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "Free",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Staunch — You may remove 1 Bleed token instead of healing for 10 HP.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Close Knit — Instead of a minor action, it is now a free action to heal an adjacent ally.",
+        "pointCost": 100,
+        "enabled": false
+      },
+      {
+        "benefit": "Multitask — You must have only one hand free for the heal action to be used.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!GylqS3E4XJO4BraV"
+}

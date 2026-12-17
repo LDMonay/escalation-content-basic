@@ -1,0 +1,41 @@
+{
+  "_id": "d1NtBWM791yRQNZr",
+  "name": "Light Sword",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "tags": "Blade",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "melee",
+    "damageType": "slashing",
+    "damage": "2d8+15",
+    "armorMultiplier": 2,
+    "attackBonus": 1,
+    "armorPenetration": 3,
+    "handedness": "One-Handed",
+    "properties": "Reliable, Accurate 1",
+    "range": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!d1NtBWM791yRQNZr"
+}

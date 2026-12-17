@@ -1,0 +1,48 @@
+{
+  "_id": "SvBDmJhu5BdQBKZL",
+  "name": "Macabre Shield",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Impaler Spikes</em></p><p>As a minor action, affix an adjacent corpse to your spikes. You may only have one corpse carried at a time, and while one is affixed, you suffer a -1 Speed penalty. Dropping the corpse is a minor action. The corpse is considered adjacent for the purpose of the Hematovore base ability.</p><p>As a reaction to an enemy attack, use the corpse as a shield against that attack. This grants you armor equivalent to the armor values of the corpse when it was alive. The corpse is then destroyed.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Ergonomic Placement — There is no more speed penalty for affixed corpses.",
+        "pointCost": 30,
+        "enabled": false
+      },
+      {
+        "benefit": "More Space — You may carry up to two corpses at a time.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Finisher — If you kill a unit in melee, you might affix their corpse (if any) as a free action.",
+        "pointCost": 30,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!SvBDmJhu5BdQBKZL"
+}

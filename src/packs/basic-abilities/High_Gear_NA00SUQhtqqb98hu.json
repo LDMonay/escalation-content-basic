@@ -1,0 +1,147 @@
+{
+  "_id": "NA00SUQhtqqb98hu",
+  "name": "High Gear",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per combat or by spending 1 power, upon being inflicted Slow tokens by an enemy source, you gain Haste tokens instead (same level and quantity).</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "WW4bEC55TmPi4nsa",
+      "name": "Haste 1",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Raises Speed by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 1900000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknHaste00001"
+      },
+      "_key": "!items.effects!NA00SUQhtqqb98hu.WW4bEC55TmPi4nsa"
+    },
+    {
+      "_id": "ZthSa7DMyfsAGUEJ",
+      "name": "Haste 2",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Speed by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknHaste00002"
+      },
+      "_key": "!items.effects!NA00SUQhtqqb98hu.ZthSa7DMyfsAGUEJ"
+    },
+    {
+      "_id": "MH9o7giTpLb2kEdw",
+      "name": "Haste 3",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 3,
+        "permanent": false
+      },
+      "description": "<p>Raises Speed by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknHaste00003"
+      },
+      "_key": "!items.effects!NA00SUQhtqqb98hu.MH9o7giTpLb2kEdw"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!NA00SUQhtqqb98hu"
+}

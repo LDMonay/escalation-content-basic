@@ -1,0 +1,33 @@
+{
+  "_id": "jqPCNVLGg2gQyVHt",
+  "name": "Epinephrine Injector",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Stabilizes. Targets ally.</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 20,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!jqPCNVLGg2gQyVHt"
+}

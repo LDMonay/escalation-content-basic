@@ -1,0 +1,81 @@
+{
+  "_id": "P09PIfAZQPFf24AS",
+  "name": "Bullet Deflection",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p><em>Stance</em></p><p>To hold this stance, you must be wielding a 'Blade' melee weapon.</p><p>When in Bullet Deflection stance, you gain a bonus to your profile equal to 1 + your melee bonus. You suffer a -2 to your Defense and -2 to your melee attack's accuracy.</p><p>Upon being targeted by a ranged attack, spend 1 power, gain +3 to your Profile against that attack. You may use this reaction after the attack roll is made but before the attack is resolved.</p>",
+    "tags": "Stim, Stance",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "hluTsncVAYoJtC8d",
+      "name": "Bullet Deflection",
+      "img": "icons/svg/upgrade.svg",
+      "type": "stance",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.profile.stanceBonus",
+            "type": "add",
+            "value": 1
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.profile.stanceBonus",
+            "type": "add",
+            "value": "@melee"
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.defense.stanceBonus",
+            "type": "subtract",
+            "value": 2
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.accuracy.melee",
+            "type": "subtract",
+            "value": 2
+          }
+        ]
+      },
+      "description": "<p>+1 Profile plus your Melee bonus, -2 Defense, -2 melee accuracy.</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!P09PIfAZQPFf24AS.hluTsncVAYoJtC8d"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!P09PIfAZQPFf24AS"
+}

@@ -1,0 +1,66 @@
+{
+  "_id": "xR4ZGEboHjBhkZnj",
+  "name": "Ballistic Shield",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Shield",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "bark": null,
+    "benefitsDescription": "Handling One-Handed, -2 Speed, -1 Defense",
+    "armorBonuses": [
+      {
+        "armorType": "ballistic",
+        "value": 5
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "YjPjZtUO2SY2trMX",
+      "name": "Ballistic Shield",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.defense.miscBonus",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-2 Speed, -1 Defense</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!xR4ZGEboHjBhkZnj.YjPjZtUO2SY2trMX"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!xR4ZGEboHjBhkZnj"
+}

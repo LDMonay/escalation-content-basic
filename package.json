@@ -1,0 +1,30 @@
+{
+    "name": "escalation-content-basic",
+    "version": "0.1.0",
+    "private": true,
+    "type": "module",
+    "description": "Compendium content module for the ESCALATION : Locked & Loaded system.",
+    "scripts": {
+        "build": "node ./tools/build.mjs",
+        "deploy": "node ./tools/build.mjs && node ./tools/deploy.mjs",
+        "extract": "node ./tools/extract.mjs",
+        "format": "prettier --write --cache .",
+        "format:check": "prettier --check --cache ."
+    },
+    "repository": {
+        "type": "git",
+        "url": "git+https://github.com/LDMonay/escalation-content-basic.git"
+    },
+    "bugs": {
+        "url": "https://github.com/LDMonay/escalation-content-basic/issues"
+    },
+    "homepage": "https://github.com/LDMonay/escalation-content-basic#readme",
+    "author": "Mantis",
+    "license": "GPL-3.0",
+    "devDependencies": {
+        "@foundryvtt/foundryvtt-cli": "^1.0.4",
+        "exceljs": "^4.4.0",
+        "fs-extra": "^11.3.0",
+        "prettier": "^3.5.3"
+    }
+}

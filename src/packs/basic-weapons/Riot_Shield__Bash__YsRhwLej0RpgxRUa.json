@@ -1,0 +1,41 @@
+{
+  "_id": "YsRhwLej0RpgxRUa",
+  "name": "Riot Shield (Bash)",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "tags": "Shield",
+    "ignoreCost": true,
+    "pointCost": 0,
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "melee",
+    "damageType": "blunt",
+    "damage": "1d8+12",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 0,
+    "handedness": "One-Handed",
+    "properties": "",
+    "range": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!YsRhwLej0RpgxRUa"
+}

@@ -1,0 +1,62 @@
+{
+  "_id": "F0c6GlX8bWlSARI6",
+  "name": "Heavy Boots",
+  "type": "equipment",
+  "img": "icons/svg/walk.svg",
+  "system": {
+    "description": "<p>Immune to Unstable terrain, -1 Speed.</p><p>2 Actions to take on/off.</p>",
+    "tags": "Footwear",
+    "ignoreCost": false,
+    "pointCost": 50,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "12ljhK1farSIbXSa",
+      "name": "Heavy Boots",
+      "img": "icons/svg/walk.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!F0c6GlX8bWlSARI6.12ljhK1farSIbXSa"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!F0c6GlX8bWlSARI6"
+}

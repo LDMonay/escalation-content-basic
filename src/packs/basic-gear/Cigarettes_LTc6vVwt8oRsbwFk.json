@@ -1,0 +1,34 @@
+{
+  "_id": "LTc6vVwt8oRsbwFk",
+  "name": "Cigarettes",
+  "type": "equipment",
+  "img": "icons/svg/fire.svg",
+  "system": {
+    "description": "<p>Smoking Kills. Take 1 damage. Damn, you're cool.</p>",
+    "tags": "Cool",
+    "ignoreCost": false,
+    "pointCost": 0,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 20,
+      "max": 20,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!LTc6vVwt8oRsbwFk"
+}

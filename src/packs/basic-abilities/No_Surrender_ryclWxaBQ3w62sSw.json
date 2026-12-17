@@ -1,0 +1,206 @@
+{
+  "_id": "ryclWxaBQ3w62sSw",
+  "name": "No Surrender",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per combat, if you are the last conscious unit of your team, you gain 2 Active 1, 2 Bolster 3, 2 Impervious 3, 2 Evasive 3 and 30 Vigor.</p><p>This ability only triggers if you did not start combat solo, or if all other members of your team were non-combattant (up to the GM's interpretation).</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "3s4h5eHe6oQGpQOz",
+      "name": "Active 1",
+      "img": "icons/svg/clockwork.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.actions",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Grants additional actions per turn equal to this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 3700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknActive0001"
+      },
+      "_key": "!items.effects!ryclWxaBQ3w62sSw.3s4h5eHe6oQGpQOz"
+    },
+    {
+      "_id": "vMaHwxvKe8wdKabJ",
+      "name": "Bolster 3",
+      "img": "icons/svg/combat.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.aim",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 3,
+        "permanent": false
+      },
+      "description": "<p>Raises Melee and Aim by this effect's level, improving both attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknBolster003"
+      },
+      "_key": "!items.effects!ryclWxaBQ3w62sSw.vMaHwxvKe8wdKabJ"
+    },
+    {
+      "_id": "4ApFXMLLn7Bwlxf3",
+      "name": "Impervious 3",
+      "img": "icons/svg/holy-shield.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.grit.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.morale.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 3,
+        "permanent": false
+      },
+      "description": "<p>Raises Grit, Awareness and Morale saves by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 3300000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknImpervio03"
+      },
+      "_key": "!items.effects!ryclWxaBQ3w62sSw.4ApFXMLLn7Bwlxf3"
+    },
+    {
+      "_id": "KYeRStsPBkRiA18S",
+      "name": "Evasive 3",
+      "img": "icons/svg/invisible.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.profile.miscBonus",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 3,
+        "permanent": false
+      },
+      "description": "<p>Raises Profile by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 4800000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknEvasive003"
+      },
+      "_key": "!items.effects!ryclWxaBQ3w62sSw.KYeRStsPBkRiA18S"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!ryclWxaBQ3w62sSw"
+}

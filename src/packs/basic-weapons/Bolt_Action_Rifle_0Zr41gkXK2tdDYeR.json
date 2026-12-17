@@ -1,0 +1,44 @@
+{
+  "_id": "0Zr41gkXK2tdDYeR",
+  "name": "Bolt Action Rifle",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Rifle",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "powerCost": 0,
+    "capacity": {
+      "value": 5,
+      "max": 5,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "2d10+16",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 5,
+    "handedness": "Two-Handed",
+    "properties": "Reliable, Recoil 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 8,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!0Zr41gkXK2tdDYeR"
+}

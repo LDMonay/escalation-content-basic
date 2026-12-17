@@ -1,0 +1,44 @@
+{
+  "_id": "vbFjM3cCTbDaqmGC",
+  "name": "Chainsaw",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 400,
+    "powerCost": 0,
+    "capacity": {
+      "value": 4,
+      "max": 4,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "melee",
+    "damageType": "slashing",
+    "damage": "4d8+22",
+    "armorMultiplier": 4,
+    "attackBonus": -1,
+    "armorPenetration": 5,
+    "handedness": "Two-Handed",
+    "properties": "Unreliable, Recoil 3, Loud",
+    "keyProperties": {
+      "recoil": 3
+    },
+    "range": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!vbFjM3cCTbDaqmGC"
+}

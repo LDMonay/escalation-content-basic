@@ -1,0 +1,226 @@
+{
+  "_id": "h72UEfVrmnC3zb7F",
+  "name": "Mutant (Spec)",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Hematovore</em></p><p>You gain Armor All 2</p><p>Whenever you use power, gain one of your choice :</p><ul><li>Wrath 1</li><li>Haste 1</li><li>Guarded 1</li><li>Impervious 1</li></ul>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "ayo10dOvffr19Kic",
+      "name": "Mutant (Spec)",
+      "img": "icons/svg/upgrade.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.armorBonus.all",
+            "type": "add",
+            "value": 2
+          }
+        ]
+      },
+      "description": "<p>Armor All +2</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!h72UEfVrmnC3zb7F.ayo10dOvffr19Kic"
+    },
+    {
+      "_id": "7eKHdaHwHLmKfC8O",
+      "name": "Wrath 1",
+      "img": "icons/svg/sword.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Raises Melee by this effect's level, improving melee attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknWrath00001"
+      },
+      "_key": "!items.effects!h72UEfVrmnC3zb7F.7eKHdaHwHLmKfC8O"
+    },
+    {
+      "_id": "2DMwQCbI0ESxZgyz",
+      "name": "Haste 1",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Raises Speed by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 1900000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknHaste00001"
+      },
+      "_key": "!items.effects!h72UEfVrmnC3zb7F.2DMwQCbI0ESxZgyz"
+    },
+    {
+      "_id": "Dp9H8kTZUM94vFPN",
+      "name": "Guarded 1",
+      "img": "icons/svg/mage-shield.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.defense.miscBonus",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Raises Defense by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 4900000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknGuarded001"
+      },
+      "_key": "!items.effects!h72UEfVrmnC3zb7F.Dp9H8kTZUM94vFPN"
+    },
+    {
+      "_id": "M6DEWCMGEwgYViF1",
+      "name": "Impervious 1",
+      "img": "icons/svg/holy-shield.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.grit.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.morale.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Raises Grit, Awareness and Morale saves by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 3100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknImpervio01"
+      },
+      "_key": "!items.effects!h72UEfVrmnC3zb7F.M6DEWCMGEwgYViF1"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!h72UEfVrmnC3zb7F"
+}

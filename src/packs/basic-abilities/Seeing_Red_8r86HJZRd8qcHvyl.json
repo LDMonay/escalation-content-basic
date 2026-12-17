@@ -1,0 +1,71 @@
+{
+  "_id": "8r86HJZRd8qcHvyl",
+  "name": "Seeing Red",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When you gain a Reaper token, you also gain a permanent Wrath 1 token.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "cY0iyWT6M2OpdMYZ",
+      "name": "Wrath 1",
+      "img": "icons/svg/sword.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": true
+      },
+      "description": "<p>Raises Melee by this effect's level, improving melee attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-permanent.ActiveEffect.ESCPrmWrath00001"
+      },
+      "_key": "!items.effects!8r86HJZRd8qcHvyl.cY0iyWT6M2OpdMYZ"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!8r86HJZRd8qcHvyl"
+}

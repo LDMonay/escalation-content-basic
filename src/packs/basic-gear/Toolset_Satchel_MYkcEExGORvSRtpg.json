@@ -1,0 +1,62 @@
+{
+  "_id": "MYkcEExGORvSRtpg",
+  "name": "Toolset Satchel",
+  "type": "equipment",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>You may carry only one Satchel at a time.</p><p>You gain 150 pts to be spent on tools.</p><p>The gear is contained in this satchel and may only be used while the satchel is carried.</p><p>-1 Speed while carried. Minor action to drop.</p>",
+    "tags": "Satchel",
+    "ignoreCost": false,
+    "pointCost": 70,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "FIRG2hWVihVeBS5u",
+      "name": "Toolset Satchel",
+      "img": "icons/svg/item-bag.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!MYkcEExGORvSRtpg.FIRG2hWVihVeBS5u"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!MYkcEExGORvSRtpg"
+}

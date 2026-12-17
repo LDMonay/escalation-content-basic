@@ -1,0 +1,123 @@
+{
+  "_id": "UJRvhP2RlhBGZT3H",
+  "name": "Shield Charge",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>While wielding a shield, once per combat or as an action by spending 1 power, you may move up to your speed and, if you end up adjacent to a unit, you may inflict 2 Dazed 1 to them. GRIT 9: 1 Dazed 1 instead; GRIT 11: 2 Vulnerable 2 instead; GRIT 13: Negates.</p>",
+    "tags": "Shield",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "tgFe70oPTqZiBJlT",
+      "name": "Dazed 1",
+      "img": "icons/svg/daze.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.actions",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Removes actions per turn equal to this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 4000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknDazed00001"
+      },
+      "_key": "!items.effects!UJRvhP2RlhBGZT3H.tgFe70oPTqZiBJlT"
+    },
+    {
+      "_id": "xjPf9RK6V8C9Mluf",
+      "name": "Vulnerable 2",
+      "img": "icons/svg/holy-shield.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.grit.value",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.morale.value",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Lowers Grit, Awareness and Morale saves by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 3500000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknVulnerab02"
+      },
+      "_key": "!items.effects!UJRvhP2RlhBGZT3H.xjPf9RK6V8C9Mluf"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!UJRvhP2RlhBGZT3H"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "KpNJ0WxxA1pCXJOn",
+  "name": "Corpse Pragmatist",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You are more efficient at using the unit's corpses as sources of cover. You gain one level of cover when using corpses as cover when crouching or prone. (Most of the time, Crouching &rarr; No Cover to Half Cover, Prone &rarr; Half Cover to High Cover)</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!KpNJ0WxxA1pCXJOn"
+}

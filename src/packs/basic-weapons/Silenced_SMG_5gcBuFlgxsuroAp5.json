@@ -1,0 +1,41 @@
+{
+  "_id": "5gcBuFlgxsuroAp5",
+  "name": "Silenced SMG",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "SMG",
+    "ignoreCost": false,
+    "pointCost": 350,
+    "powerCost": 0,
+    "capacity": {
+      "value": 5,
+      "max": 5,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "5d4+12",
+    "armorMultiplier": 5,
+    "attackBonus": 0,
+    "armorPenetration": 2,
+    "handedness": "Two-Handed",
+    "properties": "Silent, Skirmish 3",
+    "range": 5,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!5gcBuFlgxsuroAp5"
+}

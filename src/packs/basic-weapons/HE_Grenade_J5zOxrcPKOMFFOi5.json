@@ -1,0 +1,41 @@
+{
+  "_id": "J5zOxrcPKOMFFOi5",
+  "name": "HE Grenade",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Grenade",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "explosive",
+    "damage": "8d6",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 4,
+    "handedness": "Grenade",
+    "properties": "Thrown, Burst 2",
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!J5zOxrcPKOMFFOi5"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "Cx0uyCKyVYaWlA1F",
+  "name": "Mutation - Flesh Reclaimers",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Mutant</em></p><p>Upon gaining power, you may set your Vigor to 10 times the amount of power regained.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 180,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Cx0uyCKyVYaWlA1F"
+}

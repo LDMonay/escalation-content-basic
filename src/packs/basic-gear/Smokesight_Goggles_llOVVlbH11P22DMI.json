@@ -1,0 +1,34 @@
+{
+  "_id": "llOVVlbH11P22DMI",
+  "name": "Smokesight Goggles",
+  "type": "equipment",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>While worn, you ignore 2 squares of Smoke when determining concealment.</p><p>Minor action to put on/off.</p>",
+    "tags": "Glasses",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!llOVVlbH11P22DMI"
+}

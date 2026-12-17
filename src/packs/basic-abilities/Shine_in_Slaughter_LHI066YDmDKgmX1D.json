@@ -1,0 +1,43 @@
+{
+  "_id": "LHI066YDmDKgmX1D",
+  "name": "Shine in Slaughter",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Reload: Action.</p><p>Upon killing an enemy unit, you may remove one non-DoT negative token from this unit.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Sting — DoT tokens can also be removed.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Savior — You may remove tokens from this unit or an adjacent ally.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!LHI066YDmDKgmX1D"
+}

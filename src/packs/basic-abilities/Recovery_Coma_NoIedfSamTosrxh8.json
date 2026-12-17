@@ -1,0 +1,32 @@
+{
+  "_id": "NoIedfSamTosrxh8",
+  "name": "Recovery Coma",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim or Hematovore</em></p><p>When becoming stabilized after a coma, you heal 30 hp and recover 1 power.</p>",
+    "tags": "Stim, Hematovore",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!NoIedfSamTosrxh8"
+}

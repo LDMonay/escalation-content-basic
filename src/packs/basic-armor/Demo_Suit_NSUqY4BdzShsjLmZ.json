@@ -1,0 +1,78 @@
+{
+  "_id": "NSUqY4BdzShsjLmZ",
+  "name": "Demo Suit",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "bark": null,
+    "benefitsDescription": "-1 Speed, -2 Awareness",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 3
+      },
+      {
+        "armorType": "ballistic",
+        "value": 2
+      },
+      {
+        "armorType": "explosive",
+        "value": 14
+      },
+      {
+        "armorType": "fire",
+        "value": 6
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "CZPCE7l7SoViHDjV",
+      "name": "Demo Suit",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed, -2 Awareness</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!NSUqY4BdzShsjLmZ.CZPCE7l7SoViHDjV"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!NSUqY4BdzShsjLmZ"
+}

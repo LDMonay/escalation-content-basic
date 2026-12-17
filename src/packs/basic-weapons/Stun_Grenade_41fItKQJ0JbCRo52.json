@@ -1,0 +1,80 @@
+{
+  "_id": "41fItKQJ0JbCRo52",
+  "name": "Stun Grenade",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Grenade",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "blunt",
+    "damage": "1d12+5",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 0,
+    "handedness": "Grenade",
+    "properties": "Thrown, Burst 2 (Inflict 2 Dazed 1 (Grit 12))",
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "arDQa9unO28Sk7wy",
+      "name": "Dazed 1",
+      "img": "icons/svg/daze.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.actions",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Removes actions per turn equal to this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 4000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknDazed00001"
+      },
+      "_key": "!items.effects!41fItKQJ0JbCRo52.arDQa9unO28Sk7wy"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!41fItKQJ0JbCRo52"
+}

@@ -1,0 +1,44 @@
+{
+  "_id": "25uUyGh7omNfgYMz",
+  "name": "Medium Machine Gun",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "MG",
+    "ignoreCost": false,
+    "pointCost": 450,
+    "powerCost": 0,
+    "capacity": {
+      "value": 6,
+      "max": 6,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "4d10+25",
+    "armorMultiplier": 4,
+    "attackBonus": 0,
+    "armorPenetration": 6,
+    "handedness": "Two-Handed",
+    "properties": "Unstable 2, Recoil 2, Reload 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 7,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!25uUyGh7omNfgYMz"
+}

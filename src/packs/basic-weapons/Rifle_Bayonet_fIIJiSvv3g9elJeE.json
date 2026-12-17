@@ -1,0 +1,41 @@
+{
+  "_id": "fIIJiSvv3g9elJeE",
+  "name": "Rifle Bayonet",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "tags": "Blade",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "melee",
+    "damageType": "piercing",
+    "damage": "2d6+10",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 3,
+    "handedness": "Attached / One-Handed",
+    "properties": "Reliable",
+    "range": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!fIIJiSvv3g9elJeE"
+}

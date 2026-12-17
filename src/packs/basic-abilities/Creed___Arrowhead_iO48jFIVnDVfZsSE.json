@@ -1,0 +1,60 @@
+{
+  "_id": "iO48jFIVnDVfZsSE",
+  "name": "Creed - Arrowhead",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You may only have one Creed ability.</p><p>You gain +1 Speed.</p><p>When attacking a unit with \"Creed - Bulwark\", you gain +2 to your attack's accuracy.</p>",
+    "tags": "Creed",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "AwnErt8uHdb5Q5Nq",
+      "name": "Creed - Arrowhead",
+      "img": "icons/svg/upgrade.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.speed",
+            "type": "add",
+            "value": 1
+          }
+        ]
+      },
+      "description": "<p>+1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!iO48jFIVnDVfZsSE.AwnErt8uHdb5Q5Nq"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!iO48jFIVnDVfZsSE"
+}

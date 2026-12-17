@@ -1,0 +1,120 @@
+{
+  "_id": "qJ7ukcB8vhDqR44L",
+  "name": "Mutation - Impaler Spikes",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Mutant</em></p><p>Spend 1 power, as a reaction to an enemy melee attack, inflict Bleed 20 to that enemy. GRIT 9+ : Bleed 10; GRIT 11+ : Negates.</p><p>You may use this ability only once per attack.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "Reaction",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Splinters — +2 to Save DCs",
+        "pointCost": 60,
+        "enabled": false
+      },
+      {
+        "benefit": "Double Stab — You may use this ability twice per attack.",
+        "pointCost": 40,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "P7QuDV89y9LVFv5d",
+      "name": "Bleed 20",
+      "img": "icons/svg/blood.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 20,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 200000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBleed00020"
+      },
+      "_key": "!items.effects!qJ7ukcB8vhDqR44L.P7QuDV89y9LVFv5d"
+    },
+    {
+      "_id": "oI3SQCDvvXH5qEVb",
+      "name": "Bleed 10",
+      "img": "icons/svg/blood.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 10,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBleed00010"
+      },
+      "_key": "!items.effects!qJ7ukcB8vhDqR44L.oI3SQCDvvXH5qEVb"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!qJ7ukcB8vhDqR44L"
+}

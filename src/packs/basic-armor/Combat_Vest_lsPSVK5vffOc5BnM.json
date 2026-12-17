@@ -1,0 +1,43 @@
+{
+  "_id": "lsPSVK5vffOc5BnM",
+  "name": "Combat Vest",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "bark": null,
+    "benefitsDescription": "",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 2
+      },
+      {
+        "armorType": "blunt",
+        "value": 2
+      },
+      {
+        "armorType": "slashing",
+        "value": 4
+      },
+      {
+        "armorType": "piercing",
+        "value": 2
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!lsPSVK5vffOc5BnM"
+}

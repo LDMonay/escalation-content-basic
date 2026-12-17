@@ -1,0 +1,62 @@
+{
+  "_id": "AW51t5LkAtdCqPuh",
+  "name": "Jet Pack",
+  "type": "equipment",
+  "img": "icons/svg/wing.svg",
+  "system": {
+    "description": "<p>Reload: Action.</p><p>As a minor action, you may fly in the air up to 5 squares over ground level until the start of your next turn.</p><p>As a minor action, you may land from up to 10 squares over ground level.</p><p>As a reaction to the start of your turn and by spending a minor action, you may continue floating.</p><p>While floating, you may use the move action to fly, but cannot increase your height beyond 5 squares over ground level.</p><p>-2 Speed while worn. Loud.</p><p>Put on/off by spending two actions.</p>",
+    "tags": "Backpack",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": 4,
+      "max": 4,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "p7x63u2e88qM3CWu",
+      "name": "Jet Pack",
+      "img": "icons/svg/wing.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-2 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!AW51t5LkAtdCqPuh.p7x63u2e88qM3CWu"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!AW51t5LkAtdCqPuh"
+}

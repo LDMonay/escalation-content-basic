@@ -1,0 +1,34 @@
+{
+  "_id": "tHJ6sRw9XQ31VNxo",
+  "name": "Hacking Suite",
+  "type": "equipment",
+  "img": "icons/svg/clockwork.svg",
+  "system": {
+    "description": "<p><em>Requires Cyborg or Spycraft Lv.1 to use</em></p><p>Handling Two-Handed. Cyborgs don't require handling.</p><p>As an action or by spending 1 power, you may modify a piece of gear or device within Range 5. If that gear or device would trigger on &quot;enemy unit&quot;, it instead triggers on &quot;ally unit&quot; or vice versa. This modification lasts until it is used next.</p>",
+    "tags": "Tool",
+    "ignoreCost": false,
+    "pointCost": 110,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!tHJ6sRw9XQ31VNxo"
+}

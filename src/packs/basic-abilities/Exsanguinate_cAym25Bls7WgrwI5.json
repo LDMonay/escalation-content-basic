@@ -1,0 +1,196 @@
+{
+  "_id": "cAym25Bls7WgrwI5",
+  "name": "Exsanguinate",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Reload: Minor Action.</p><p>By spending 1 power, when hitting a wounded enemy unit with a melee attack, inflict Bleed 30 (GRIT 10: Bleed 20, GRIT 13: Bleed 10, GRIT 15: Negates).</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "actionsToUse": "",
+    "powerCost": 1,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Endless Slaughter — No more uses. Activate only once per attack.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Disable — Instead of Bleed 30, you may inflict 3 Weak 3 (GRIT 10: 2 Weak 3, GRIT 13: Weak 3, GRIT 15: Negates)",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "fzbAx8HYEnXHfdfT",
+      "name": "Bleed 30",
+      "img": "icons/svg/blood.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 30,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 300000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBleed00030"
+      },
+      "_key": "!items.effects!cAym25Bls7WgrwI5.fzbAx8HYEnXHfdfT"
+    },
+    {
+      "_id": "k8YpEtOhr3Pt4rVs",
+      "name": "Bleed 20",
+      "img": "icons/svg/blood.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 20,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 200000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBleed00020"
+      },
+      "_key": "!items.effects!cAym25Bls7WgrwI5.k8YpEtOhr3Pt4rVs"
+    },
+    {
+      "_id": "hGbFIWJa7cBxDRET",
+      "name": "Bleed 10",
+      "img": "icons/svg/blood.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 10,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBleed00010"
+      },
+      "_key": "!items.effects!cAym25Bls7WgrwI5.hGbFIWJa7cBxDRET"
+    },
+    {
+      "_id": "CBu4ats48D8h1qH0",
+      "name": "Weak 3",
+      "img": "icons/svg/sword.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 3,
+        "permanent": false
+      },
+      "description": "<p>Lowers Melee by this effect's level, worsening melee attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 3,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 600000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknWeak000003"
+      },
+      "_key": "!items.effects!cAym25Bls7WgrwI5.CBu4ats48D8h1qH0"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!cAym25Bls7WgrwI5"
+}

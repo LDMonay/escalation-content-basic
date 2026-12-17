@@ -1,0 +1,32 @@
+{
+  "_id": "3W9tCOx8xmRmZqTu",
+  "name": "Scavenger",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You may use without penalties and reload one salvaged weapon or piece of gear of cost no higher than 300 pts. This item can be kept for the duration of a mission or switched thereafter. If the item is kept after a mission, and the GM allows it, you may keep using it by paying its point cost and adding it to your standard gear.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!3W9tCOx8xmRmZqTu"
+}

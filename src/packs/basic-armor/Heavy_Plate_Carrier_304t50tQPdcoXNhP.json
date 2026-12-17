@@ -1,0 +1,67 @@
+{
+  "_id": "304t50tQPdcoXNhP",
+  "name": "Heavy Plate Carrier",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 300,
+    "bark": null,
+    "benefitsDescription": "-1 Speed",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 4
+      },
+      {
+        "armorType": "ballistic",
+        "value": 5
+      },
+      {
+        "armorType": "explosive",
+        "value": 4
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "5A3hwwawK0y1vDg6",
+      "name": "Heavy Plate Carrier",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!304t50tQPdcoXNhP.5A3hwwawK0y1vDg6"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!304t50tQPdcoXNhP"
+}

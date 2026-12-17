@@ -1,0 +1,43 @@
+{
+  "_id": "VJ0ATlU4IFAKzBzi",
+  "name": "Mutation - Extra Arm",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Mutant</em></p><p>You have one more arm, allowing you to have an additional hand free to use weapons or gear.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Arms — Gain one more arm.",
+        "pointCost": 100,
+        "enabled": false
+      },
+      {
+        "benefit": "Rewield — When taking the handling minor action, you may wield/unwield two sets of items instead of one.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!VJ0ATlU4IFAKzBzi"
+}

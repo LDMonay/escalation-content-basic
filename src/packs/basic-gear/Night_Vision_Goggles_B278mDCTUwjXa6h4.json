@@ -1,0 +1,62 @@
+{
+  "_id": "B278mDCTUwjXa6h4",
+  "name": "Night Vision Goggles",
+  "type": "equipment",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>While worn, no penalty in Obscurity, Penumbra or New Moon (outside), -2 Awareness, -2 accuracy and Awareness while in light.</p><p>Minor action to put on/off.</p>",
+    "tags": "Tool, Vision, Glasses",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "rSz3f2ElPELCa6Qp",
+      "name": "Night Vision Goggles",
+      "img": "icons/svg/eye.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-2 Awareness</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!B278mDCTUwjXa6h4.rSz3f2ElPELCa6Qp"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!B278mDCTUwjXa6h4"
+}

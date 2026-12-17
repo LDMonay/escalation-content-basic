@@ -1,0 +1,31 @@
+{
+  "_id": "P1716Pz6JEkGIq6I",
+  "name": "Flameproof Suit",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "bark": null,
+    "benefitsDescription": "Applies to DoT",
+    "armorBonuses": [
+      {
+        "armorType": "fire",
+        "value": 15
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!P1716Pz6JEkGIq6I"
+}

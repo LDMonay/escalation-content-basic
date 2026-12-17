@@ -1,0 +1,32 @@
+{
+  "_id": "1RJjffA0ZeoPnwMG",
+  "name": "Overwatch",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When readying a ranged attack action, if that reaction would trigger upon an enemy moving or attacking. It may trigger one more time per turn (but only one time per enemy action).</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!1RJjffA0ZeoPnwMG"
+}

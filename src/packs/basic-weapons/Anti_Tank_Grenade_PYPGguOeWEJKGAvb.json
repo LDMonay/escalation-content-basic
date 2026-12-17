@@ -1,0 +1,41 @@
+{
+  "_id": "PYPGguOeWEJKGAvb",
+  "name": "Anti-Tank Grenade",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Grenade",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "explosive",
+    "damage": "1d10+20",
+    "armorMultiplier": 1,
+    "attackBonus": -2,
+    "armorPenetration": 12,
+    "handedness": "Grenade",
+    "properties": "Thrown, Inaccurate",
+    "range": 3,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!PYPGguOeWEJKGAvb"
+}

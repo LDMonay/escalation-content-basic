@@ -1,0 +1,32 @@
+{
+  "_id": "p9BDkoy8GTCu6FjJ",
+  "name": "Skeletonized Gear",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Maintenance Lv.1</em></p><p>At the start of a battle, choose one weapon used by this unit, it loses 1 level of Unstable or Very Unstable. If that weapon does not have any level of Unstable or Very Unstable, it gains 1 level of Skirmish instead.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!p9BDkoy8GTCu6FjJ"
+}

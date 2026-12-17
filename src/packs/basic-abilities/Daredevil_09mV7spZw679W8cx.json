@@ -1,0 +1,32 @@
+{
+  "_id": "09mV7spZw679W8cx",
+  "name": "Daredevil",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per combat, when this unit suffers from an effect (such as being afflicted with negative tokens), they do not.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!09mV7spZw679W8cx"
+}

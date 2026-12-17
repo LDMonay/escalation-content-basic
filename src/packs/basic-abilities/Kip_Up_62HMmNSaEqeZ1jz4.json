@@ -1,0 +1,32 @@
+{
+  "_id": "62HMmNSaEqeZ1jz4",
+  "name": "Kip-Up",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Go from the Prone stance to no stance as a Minor action. As a reaction, by spending 1 power, you may go from the Prone stance to no stance. When using this reaction in response to an attack, this reaction occurs first.</p>",
+    "tags": "Stance",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!62HMmNSaEqeZ1jz4"
+}

@@ -1,0 +1,67 @@
+{
+  "_id": "Q8OBlQTpO7gMFRhV",
+  "name": "Jitter Stance",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Stance</em></p><p>You gain the Jitter Stance.</p><p>While in that stance, -2 to Aim and Melee.</p><p>If within a target area of an AoE attack, once per turn, move 1 square. This movement resolves before the attack.</p><p>This does not trigger against AoE attacks originating from devices such as mines.</p>",
+    "tags": "Stance",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "LbJBho5HXWIIpMue",
+      "name": "Jitter",
+      "img": "icons/svg/upgrade.svg",
+      "type": "stance",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.aim",
+            "type": "subtract",
+            "value": 2
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.melee",
+            "type": "subtract",
+            "value": 2
+          }
+        ]
+      },
+      "description": "<p>Lowers Aim and Melee by 2.</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!Q8OBlQTpO7gMFRhV.LbJBho5HXWIIpMue"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Q8OBlQTpO7gMFRhV"
+}

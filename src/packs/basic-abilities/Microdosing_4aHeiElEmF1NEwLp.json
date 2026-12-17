@@ -1,0 +1,71 @@
+{
+  "_id": "4aHeiElEmF1NEwLp",
+  "name": "Microdosing",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p>At the start of combat, you may gain an Active 1 token and lose 10 HP.</p>",
+    "tags": "Stim",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "TbhQZAoEqkpNYjOF",
+      "name": "Active 1",
+      "img": "icons/svg/clockwork.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.actions",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Grants additional actions per turn equal to this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 3700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknActive0001"
+      },
+      "_key": "!items.effects!4aHeiElEmF1NEwLp.TbhQZAoEqkpNYjOF"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!4aHeiElEmF1NEwLp"
+}

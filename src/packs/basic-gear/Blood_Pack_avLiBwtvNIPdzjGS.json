@@ -1,0 +1,33 @@
+{
+  "_id": "avLiBwtvNIPdzjGS",
+  "name": "Blood Pack",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Heals 20 HP. Hematovores also gain 2 Power and may use this item as a Minor action</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "2",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!avLiBwtvNIPdzjGS"
+}

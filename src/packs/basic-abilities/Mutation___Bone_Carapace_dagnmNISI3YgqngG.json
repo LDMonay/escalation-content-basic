@@ -1,0 +1,88 @@
+{
+  "_id": "dagnmNISI3YgqngG",
+  "name": "Mutation - Bone Carapace",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Mutant</em></p><p>-1 Speed, Ballistic 3, Explosive 3, Slashing 3, Piercing 3</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "o4pjbFi1XO6NDPsC",
+      "name": "Mutation - Bone Carapace",
+      "img": "icons/svg/upgrade.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.speed",
+            "type": "add",
+            "value": -1
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.armorBonus.ballistic",
+            "type": "add",
+            "value": 3
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.armorBonus.explosive",
+            "type": "add",
+            "value": 3
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.armorBonus.slashing",
+            "type": "add",
+            "value": 3
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.armorBonus.piercing",
+            "type": "add",
+            "value": 3
+          }
+        ]
+      },
+      "description": "<p>-1 Speed. Armor Ballistic 3, Explosive 3, Slashing 3, Piercing 3.</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!dagnmNISI3YgqngG.o4pjbFi1XO6NDPsC"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!dagnmNISI3YgqngG"
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "Q6qM4oZk4rxIOoKr",
+  "name": "Self-Burst Maniac",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p>By spending 1 power, upon being caught in an Area of Effect attack or ability originating from an ally, you gain Armor All 10 and +2 to all saves against that specific effect or attack.</p>",
+    "tags": "Stim",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Self-Inflicted — Armor All 20 and +4 when the origin of the effect is yourself.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Laying chill — This ability costs no power if your current stance is Prone.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Trap Lover — Traps are considered to be your allies.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Q6qM4oZk4rxIOoKr"
+}

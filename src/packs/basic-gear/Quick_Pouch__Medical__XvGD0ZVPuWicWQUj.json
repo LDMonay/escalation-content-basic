@@ -1,0 +1,34 @@
+{
+  "_id": "XvGD0ZVPuWicWQUj",
+  "name": "Quick Pouch (Medical)",
+  "type": "equipment",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>As a free action, you may use a medical item that costs an action or less to use.</p>",
+    "tags": "Pouch",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!XvGD0ZVPuWicWQUj"
+}

@@ -1,0 +1,60 @@
+{
+  "_id": "UEZXuit1OhdGQzm5",
+  "name": "Hyperactive",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You have one additional minor action.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "Uvi5wvsEK8cmpdWy",
+      "name": "Hyperactive",
+      "img": "icons/svg/upgrade.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.minorActions",
+            "type": "add",
+            "value": 1
+          }
+        ]
+      },
+      "description": "<p>+1 Minor Action</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!UEZXuit1OhdGQzm5.Uvi5wvsEK8cmpdWy"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!UEZXuit1OhdGQzm5"
+}

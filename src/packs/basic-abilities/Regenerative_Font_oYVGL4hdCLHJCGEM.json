@@ -1,0 +1,38 @@
+{
+  "_id": "oYVGL4hdCLHJCGEM",
+  "name": "Regenerative Font",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Regenerator</em></p><p>When using the Regenerator ability, you may spend uses of this ability instead of power.</p><p>This ability is reloaded when you eat a corpse to regain power.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Drawing deep — Uses 2/2",
+        "pointCost": 100,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!oYVGL4hdCLHJCGEM"
+}

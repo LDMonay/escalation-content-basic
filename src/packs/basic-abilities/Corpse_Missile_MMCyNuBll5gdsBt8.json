@@ -1,0 +1,32 @@
+{
+  "_id": "MMCyNuBll5gdsBt8",
+  "name": "Corpse Missile",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Cyborg or Hematovore</em></p><p>When an adjacent unit dies, spend 1 power to throw the unit's corpse as a ranged weapon attack.</p><p>Corpse : -2 Atk, 1d12+20 Blunt dmg, Range 5, AP 0, Mult 1x, Throwing; Inaccurate 2, Scatter, Knockback 1</p>",
+    "tags": "Cyborg, Hematovore",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!MMCyNuBll5gdsBt8"
+}

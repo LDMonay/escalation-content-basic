@@ -1,0 +1,34 @@
+{
+  "_id": "UrMKD1fEeNCUuDhH",
+  "name": "Flashlight",
+  "type": "equipment",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "description": "<p>Turn on and off with a minor action. Emits light up to 6 squares. Can be used in a specific direction.</p><p>A unit with a lit flashlight is revealed and is considered lit.</p>",
+    "tags": "Tool, Vision",
+    "ignoreCost": false,
+    "pointCost": 30,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!UrMKD1fEeNCUuDhH"
+}

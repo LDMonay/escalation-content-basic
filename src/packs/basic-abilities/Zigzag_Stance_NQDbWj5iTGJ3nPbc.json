@@ -1,0 +1,60 @@
+{
+  "_id": "NQDbWj5iTGJ3nPbc",
+  "name": "Zigzag Stance",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Stance</em></p><p>While in this stance, you gain +3 Profile while moving. You are considered to be moving until you take an action that does not move you (minor actions do not count). You have -1 Speed while in this stance.</p>",
+    "tags": "Stance",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "5Zg1YLW0VGhUaXMt",
+      "name": "Zigzag",
+      "img": "icons/svg/upgrade.svg",
+      "type": "stance",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.speed",
+            "type": "subtract",
+            "value": 1
+          }
+        ]
+      },
+      "description": "<p>Lowers Speed by 1.</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!NQDbWj5iTGJ3nPbc.5Zg1YLW0VGhUaXMt"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!NQDbWj5iTGJ3nPbc"
+}

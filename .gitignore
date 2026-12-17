@@ -1,0 +1,19 @@
+# IDE
+.idea/
+.vs/
+.vscode/
+*.code-workspace
+/.vim
+
+# Node Modules
+node_modules/
+
+# Distribution directory
+dist/
+
+# Misc
+.env.local
+module.zip
+
+# Local-only helpers (kept on disk, never published)
+tools/import-xlsx.mjs

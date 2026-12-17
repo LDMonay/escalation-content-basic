@@ -1,0 +1,33 @@
+{
+  "_id": "r1jd8w6mupGBzGd0",
+  "name": "Vulnerary Foam",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Removes 3 Bleed. Targets ally.</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!r1jd8w6mupGBzGd0"
+}

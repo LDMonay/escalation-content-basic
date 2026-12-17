@@ -1,0 +1,43 @@
+{
+  "_id": "jxiCxB08kUoS6K47",
+  "name": "Cobra Strike",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p>By spending 1 power, as a free action when making a melee attack, you may have that attack gain 2 levels of the Skirmish property.</p>",
+    "tags": "Stim",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "Free",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Slither — You do not trigger Opportunities for moving as a result of that attack.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Reactive — Reaction instead of free action.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!jxiCxB08kUoS6K47"
+}

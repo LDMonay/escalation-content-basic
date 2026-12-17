@@ -1,0 +1,34 @@
+{
+  "_id": "IqKwEiLG0TexiJDv",
+  "name": "Handheld Metal Detector",
+  "type": "equipment",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>Handling One-Handed.</p><p>You gain +3 to your saves to reveal traps. (Except non-metallic or primitive)</p>",
+    "tags": "Tool",
+    "ignoreCost": false,
+    "pointCost": 60,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!IqKwEiLG0TexiJDv"
+}

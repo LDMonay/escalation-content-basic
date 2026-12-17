@@ -1,0 +1,41 @@
+{
+  "_id": "un0xt4hW3cy0cb2e",
+  "name": "Magazine Fed Grenade Launcher",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "GL",
+    "ignoreCost": false,
+    "pointCost": 500,
+    "powerCost": 0,
+    "capacity": {
+      "value": 4,
+      "max": 4,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "explosive",
+    "damage": "8d6",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 4,
+    "handedness": "Two-Handed",
+    "properties": "Burst 2, Reload 3",
+    "range": 8,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!un0xt4hW3cy0cb2e"
+}

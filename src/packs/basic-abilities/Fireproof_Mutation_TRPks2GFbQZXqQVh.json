@@ -1,0 +1,32 @@
+{
+  "_id": "TRPks2GFbQZXqQVh",
+  "name": "Fireproof Mutation",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Regenerator</em></p><p>You gain Armor Burning 10, this also applies against Burn DoT (applies once per DoT tick).</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!TRPks2GFbQZXqQVh"
+}

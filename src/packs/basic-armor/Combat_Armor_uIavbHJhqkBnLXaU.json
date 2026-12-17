@@ -1,0 +1,71 @@
+{
+  "_id": "uIavbHJhqkBnLXaU",
+  "name": "Combat Armor",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "bark": null,
+    "benefitsDescription": "-1 Speed",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 3
+      },
+      {
+        "armorType": "blunt",
+        "value": 4
+      },
+      {
+        "armorType": "slashing",
+        "value": 5
+      },
+      {
+        "armorType": "piercing",
+        "value": 4
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "GPx9sokIdEXJBG0E",
+      "name": "Combat Armor",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!uIavbHJhqkBnLXaU.GPx9sokIdEXJBG0E"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!uIavbHJhqkBnLXaU"
+}

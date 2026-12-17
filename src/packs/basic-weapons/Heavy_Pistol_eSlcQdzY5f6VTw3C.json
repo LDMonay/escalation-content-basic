@@ -1,0 +1,44 @@
+{
+  "_id": "eSlcQdzY5f6VTw3C",
+  "name": "Heavy Pistol",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Pistol",
+    "ignoreCost": false,
+    "pointCost": 130,
+    "powerCost": 0,
+    "capacity": {
+      "value": 4,
+      "max": 4,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "3d8+10",
+    "armorMultiplier": 3,
+    "attackBonus": 0,
+    "armorPenetration": 4,
+    "handedness": "One-Handed",
+    "properties": "Recoil 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!eSlcQdzY5f6VTw3C"
+}

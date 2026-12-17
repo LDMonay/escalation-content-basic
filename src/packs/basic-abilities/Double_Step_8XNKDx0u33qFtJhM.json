@@ -1,0 +1,32 @@
+{
+  "_id": "8XNKDx0u33qFtJhM",
+  "name": "Double Step",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When taking a step action, you may move one additional square.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!8XNKDx0u33qFtJhM"
+}

@@ -1,0 +1,168 @@
+{
+  "_id": "srC6QCKBAfvyisG3",
+  "name": "Challenge",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p>By spending 1 power, once per combat as a minor action, challenge a visible augmented enemy with more than 50% HP. You both gain 2 Bolster 2, 2 Evasive 2 and 2 Impervious 2 tokens.</p>",
+    "tags": "Stim",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "Minor",
+    "powerCost": 1,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "As4L3LD8YIhta25j",
+      "name": "Bolster 2",
+      "img": "icons/svg/combat.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.aim",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Melee and Aim by this effect's level, improving both attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2600000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknBolster002"
+      },
+      "_key": "!items.effects!srC6QCKBAfvyisG3.As4L3LD8YIhta25j"
+    },
+    {
+      "_id": "DNZDVKKDbjvpHAZr",
+      "name": "Evasive 2",
+      "img": "icons/svg/invisible.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.profile.miscBonus",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Profile by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 4700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknEvasive002"
+      },
+      "_key": "!items.effects!srC6QCKBAfvyisG3.DNZDVKKDbjvpHAZr"
+    },
+    {
+      "_id": "4DhxR8eLVUxwNT4F",
+      "name": "Impervious 2",
+      "img": "icons/svg/holy-shield.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.grit.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.morale.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Grit, Awareness and Morale saves by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 3200000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknImpervio02"
+      },
+      "_key": "!items.effects!srC6QCKBAfvyisG3.4DhxR8eLVUxwNT4F"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!srC6QCKBAfvyisG3"
+}

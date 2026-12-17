@@ -1,0 +1,41 @@
+{
+  "_id": "pUhMQRSC0JlCxiqW",
+  "name": "Tactical Spear",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "tags": "Spear",
+    "ignoreCost": false,
+    "pointCost": 300,
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "melee",
+    "damageType": "piercing",
+    "damage": "2d10+15",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 5,
+    "handedness": "Two-Handed",
+    "properties": "Reliable",
+    "range": 2,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!pUhMQRSC0JlCxiqW"
+}

@@ -1,0 +1,43 @@
+{
+  "_id": "zZdLTftN0vFRDV45",
+  "name": "Mutation - Wallbreaker",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Mutant</em></p><p>Spend 1 power, you may destroy one wall or obstacle as part of a move provided the wall has an armor value of 12 or lower.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Streamlined — Armor value 14 instead",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Routine — Once per round, this ability is free.",
+        "pointCost": 100,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!zZdLTftN0vFRDV45"
+}

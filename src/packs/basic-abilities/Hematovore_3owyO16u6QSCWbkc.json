@@ -1,0 +1,32 @@
+{
+  "_id": "3owyO16u6QSCWbkc",
+  "name": "Hematovore",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>As an action, eat a nearby corpse, you regain 1 power. This unit cannot gain Reaper tokens.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": true,
+    "pointCost": 0,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!3owyO16u6QSCWbkc"
+}

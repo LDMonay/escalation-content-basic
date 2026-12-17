@@ -1,0 +1,32 @@
+{
+  "_id": "K3sRrkbMHA8IGNOb",
+  "name": "Bodyguard",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>At the end of this unit's turn, they may choose one adjacent unit to cover. That unit gains Half Cover for one round, as long as the bodyguard is alive and adjacent.</p><p>When resolving cover against the bodyguard, the attacker may use the covered unit to determine range and cover.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!K3sRrkbMHA8IGNOb"
+}

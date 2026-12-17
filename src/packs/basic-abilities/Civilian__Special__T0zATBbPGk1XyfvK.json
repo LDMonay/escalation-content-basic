@@ -1,0 +1,67 @@
+{
+  "_id": "T0zATBbPGk1XyfvK",
+  "name": "Civilian (Special)",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>This ability becomes inactive for the entire combat/scene if you carry any visible weapons or wear body armor / military uniforms.</p><p>You have +4 profile and defense.</p>",
+    "tags": "Special",
+    "ignoreCost": true,
+    "pointCost": 0,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "lymdi3e30BHBvGHA",
+      "name": "Civilian (Special)",
+      "img": "icons/svg/upgrade.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.profile.miscBonus",
+            "type": "add",
+            "value": 4
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.defense.miscBonus",
+            "type": "add",
+            "value": 4
+          }
+        ]
+      },
+      "description": "<p>+4 Profile, +4 Defense</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!T0zATBbPGk1XyfvK.lymdi3e30BHBvGHA"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!T0zATBbPGk1XyfvK"
+}

@@ -1,0 +1,48 @@
+{
+  "_id": "OhAEm0b4EWj1YPP6",
+  "name": "Inner Focus",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>As an action, lose a Weak or Dazzled token of Level 2 or less, or a Suppress 1 token.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Zen — +1 max level of token removed.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Breathing — Or a Slow token of level 2 or less.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Turbo — You may no longer use this ability as an action instead, once per round use it as a minor action.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!OhAEm0b4EWj1YPP6"
+}

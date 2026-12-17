@@ -1,0 +1,38 @@
+{
+  "_id": "dGxgTxBTVHkP8XMa",
+  "name": "Reload and Reset",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Upon reloading a weapon with no more ammo, you may remove one negative token from this unit.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 180,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Tactical Care — You may instead remove one DoT token from this unit.",
+        "pointCost": 40,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!dGxgTxBTVHkP8XMa"
+}

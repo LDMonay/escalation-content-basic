@@ -1,0 +1,73 @@
+{
+  "_id": "S6xK0ctpXhnxHj9U",
+  "name": "Toxic Blanch",
+  "type": "equipment",
+  "img": "icons/svg/poison.svg",
+  "system": {
+    "description": "<p>As an action or by spending 1 power, coat a melee weapon with poison. The next attack with that weapon inflicts 3 Toxic 10 tokens (GRIT 10: 2 tokens, GRIT 13 Negates).</p>",
+    "tags": "Poison",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 3,
+      "max": 3,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "Cq19HbjcMYEadq91",
+      "name": "Toxic 10",
+      "img": "icons/svg/poison.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 10,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 3,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotToxic00010"
+      },
+      "_key": "!items.effects!S6xK0ctpXhnxHj9U.Cq19HbjcMYEadq91"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!S6xK0ctpXhnxHj9U"
+}

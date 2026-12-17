@@ -1,0 +1,116 @@
+{
+  "_id": "QmKj68075UVqZeSV",
+  "name": "Chip on Your Shoulder",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>On combat start, you gain a permanent Haste 1 token and a permanent Bolster 1 token.</p><p>The first time a unit dies this combat, the two tokens are lost.</p><p>If that unit was an enemy that you killed, you keep the tokens.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 300,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "Q6H8lSB8nyQHlaPc",
+      "name": "Haste 1",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": true
+      },
+      "description": "<p>Raises Speed by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 1900000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-permanent.ActiveEffect.ESCPrmHaste00001"
+      },
+      "_key": "!items.effects!QmKj68075UVqZeSV.Q6H8lSB8nyQHlaPc"
+    },
+    {
+      "_id": "X3sN7ERnhdYYFRnX",
+      "name": "Bolster 1",
+      "img": "icons/svg/combat.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.aim",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": true
+      },
+      "description": "<p>Raises Melee and Aim by this effect's level, improving both attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2500000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-permanent.ActiveEffect.ESCPrmBolster001"
+      },
+      "_key": "!items.effects!QmKj68075UVqZeSV.X3sN7ERnhdYYFRnX"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!QmKj68075UVqZeSV"
+}

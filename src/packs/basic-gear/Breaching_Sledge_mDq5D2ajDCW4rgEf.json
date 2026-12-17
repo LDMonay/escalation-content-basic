@@ -1,0 +1,34 @@
+{
+  "_id": "mDq5D2ajDCW4rgEf",
+  "name": "Breaching Sledge",
+  "type": "equipment",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Your Demolition skill level is increased by 1 for the purpose of breaching walls.</p>",
+    "tags": "Tool",
+    "ignoreCost": false,
+    "pointCost": 70,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!mDq5D2ajDCW4rgEf"
+}

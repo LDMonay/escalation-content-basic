@@ -1,0 +1,53 @@
+{
+  "_id": "fZ1pmDQR9NGbCCcw",
+  "name": "Nerve Slave",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Hematovore</em></p><p>The hematovore grows a long nerve fiber akin to a whip from one of their wrists.</p><p>As an action, make a melee attack at a target unit within range 3 with a -2 accuracy penalty. If this attack hits, you now control the target unit (GRIT 10 or MORALE 13 Negates). You must spend your actions to have the controlled unit act, furthermore, the target unit cannot move further than within range 3 or else the connection is severed. You must have one hand free to exert control. Cyborgs, Psions and other Hematovores are immune, Stims cannot use Stim-only abilities while controlled. While controlled, the unit is jittery and its face is strangely frozen, you do not have fine enough control to make the target speak and cannot use any of their active skills (but they can still get benefits from passive skill bonuses such as Pathfinding). The fiber has Profile 12, Defense equal to yours, and 10 HP, if it is destroyed, you lose control. Only up to two units may be controlled at a time.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 300,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Fine Control — Controlled stims can now use their abilities, and the controlled targets appear normal, you may have them speak.",
+        "pointCost": 100,
+        "enabled": false
+      },
+      {
+        "benefit": "Improved fiber — The nerve fiber becomes extremely fine and hard to spot. It has Profile 14 instead and benefits from Partial concealment against ranged attacks. Furthermore, you no longer require a hand free to control the target.",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Improved control — While a unit is controlled, if you do not spend any actions on that unit during your turn, you gain one action that can be used only to control that unit.",
+        "pointCost": 100,
+        "enabled": false
+      },
+      {
+        "benefit": "Longer fiber — After the initial melee attack, the controlled unit may now move up to range 6 instead of range 3.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!fZ1pmDQR9NGbCCcw"
+}

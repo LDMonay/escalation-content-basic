@@ -1,0 +1,31 @@
+{
+  "_id": "qHhTXPdSEJPVS3cT",
+  "name": "Covert Ballistic Vest",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "bark": null,
+    "benefitsDescription": "Invisible under clothes",
+    "armorBonuses": [
+      {
+        "armorType": "ballistic",
+        "value": 5
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!qHhTXPdSEJPVS3cT"
+}

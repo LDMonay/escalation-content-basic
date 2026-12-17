@@ -1,0 +1,74 @@
+{
+  "_id": "VQnGAYcKfgUz5LGG",
+  "name": "Creed - Sovereign",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You may only have one Creed ability.</p><p>You gain +1 to all Saves.</p><p>When attacking a unit with \"Creed - Arrowhead\", you gain +2 to your attack's accuracy.</p>",
+    "tags": "Creed",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "1hOlPONuUugqOKGJ",
+      "name": "Creed - Sovereign",
+      "img": "icons/svg/upgrade.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": 1
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.saves.grit.value",
+            "type": "add",
+            "value": 1
+          },
+          {
+            "phase": "initial",
+            "priority": null,
+            "key": "system.saves.morale.value",
+            "type": "add",
+            "value": 1
+          }
+        ]
+      },
+      "description": "<p>+1 Awareness, +1 Grit, +1 Morale</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!VQnGAYcKfgUz5LGG.1hOlPONuUugqOKGJ"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!VQnGAYcKfgUz5LGG"
+}

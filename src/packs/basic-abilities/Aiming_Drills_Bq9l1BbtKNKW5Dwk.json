@@ -1,0 +1,32 @@
+{
+  "_id": "Bq9l1BbtKNKW5Dwk",
+  "name": "Aiming Drills",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You do not lose Aiming bonuses when moving.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Bq9l1BbtKNKW5Dwk"
+}

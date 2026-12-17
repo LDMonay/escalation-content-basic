@@ -1,0 +1,130 @@
+{
+  "_id": "6tFp1DD9NkQZfxBe",
+  "name": "Elite (Special)",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>This unit gains a permanent Bolster 2 and Impervious 2 status.</p>",
+    "tags": "Special",
+    "ignoreCost": true,
+    "pointCost": 0,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "6xNyi4zcmOm3Y5GK",
+      "name": "Bolster 2",
+      "img": "icons/svg/combat.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.aim",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": true
+      },
+      "description": "<p>Raises Melee and Aim by this effect's level, improving both attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2600000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-permanent.ActiveEffect.ESCPrmBolster002"
+      },
+      "_key": "!items.effects!6tFp1DD9NkQZfxBe.6xNyi4zcmOm3Y5GK"
+    },
+    {
+      "_id": "QherBc1yI3e8SWwy",
+      "name": "Impervious 2",
+      "img": "icons/svg/holy-shield.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.grit.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.morale.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": true
+      },
+      "description": "<p>Raises Grit, Awareness and Morale saves by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 3200000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-permanent.ActiveEffect.ESCPrmImpervio02"
+      },
+      "_key": "!items.effects!6tFp1DD9NkQZfxBe.QherBc1yI3e8SWwy"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!6tFp1DD9NkQZfxBe"
+}

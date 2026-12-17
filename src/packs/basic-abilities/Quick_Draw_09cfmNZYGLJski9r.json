@@ -1,0 +1,32 @@
+{
+  "_id": "09cfmNZYGLJski9r",
+  "name": "Quick Draw",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Provided you have a hand free or wielding a pistol or revolver, putting away or readying a pistol or revolver becomes a free action.</p>",
+    "tags": "Pistol",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!09cfmNZYGLJski9r"
+}

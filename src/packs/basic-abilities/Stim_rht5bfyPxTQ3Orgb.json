@@ -1,0 +1,71 @@
+{
+  "_id": "rht5bfyPxTQ3Orgb",
+  "name": "Stim",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per turn, spend one power, gain an Active 1 token.</p>",
+    "tags": "Stim",
+    "ignoreCost": true,
+    "pointCost": 0,
+    "actionsToUse": "",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "r2r9Z34kPDUcrFJr",
+      "name": "Active 1",
+      "img": "icons/svg/clockwork.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.actions",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Grants additional actions per turn equal to this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 3700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknActive0001"
+      },
+      "_key": "!items.effects!rht5bfyPxTQ3Orgb.r2r9Z34kPDUcrFJr"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!rht5bfyPxTQ3Orgb"
+}

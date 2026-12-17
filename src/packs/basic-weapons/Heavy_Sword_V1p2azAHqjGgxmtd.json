@@ -1,0 +1,44 @@
+{
+  "_id": "V1p2azAHqjGgxmtd",
+  "name": "Heavy Sword",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "tags": "Blade",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "melee",
+    "damageType": "slashing",
+    "damage": "1d12+20",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 5,
+    "handedness": "One-Handed",
+    "properties": "Reliable, Recoil 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!V1p2azAHqjGgxmtd"
+}

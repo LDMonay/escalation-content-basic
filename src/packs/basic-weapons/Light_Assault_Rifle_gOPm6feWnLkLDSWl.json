@@ -1,0 +1,44 @@
+{
+  "_id": "gOPm6feWnLkLDSWl",
+  "name": "Light Assault Rifle",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Rifle",
+    "ignoreCost": false,
+    "pointCost": 350,
+    "powerCost": 0,
+    "capacity": {
+      "value": 6,
+      "max": 6,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "3d8+16",
+    "armorMultiplier": 3,
+    "attackBonus": 0,
+    "armorPenetration": 3,
+    "handedness": "Two-Handed",
+    "properties": "Recoil 2, Reliable",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 8,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!gOPm6feWnLkLDSWl"
+}

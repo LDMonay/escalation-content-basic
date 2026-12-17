@@ -1,0 +1,38 @@
+{
+  "_id": "kWUzoBzaL9M3TDat",
+  "name": "Flame Sight",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When this unit has Burn tokens and attacks a unit with Concealment, the attack resolves against Partial concealment instead.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Null — In addition, for units with partial concealment, the attack ignores it.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!kWUzoBzaL9M3TDat"
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "0m7h5fgEpp1AaeLK",
+  "name": "Tactical Crossbow",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Special",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "piercing",
+    "damage": "1d12+15",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 4,
+    "handedness": "Two-Handed",
+    "properties": "Silent, Reliable, Swift Reload",
+    "range": 6,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!0m7h5fgEpp1AaeLK"
+}

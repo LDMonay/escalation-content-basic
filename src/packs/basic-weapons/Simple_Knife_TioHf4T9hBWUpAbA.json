@@ -1,0 +1,41 @@
+{
+  "_id": "TioHf4T9hBWUpAbA",
+  "name": "Simple Knife",
+  "type": "weapon",
+  "img": "icons/svg/sword.svg",
+  "system": {
+    "description": "",
+    "tags": "Blade",
+    "ignoreCost": false,
+    "pointCost": 50,
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "melee",
+    "damageType": "slashing",
+    "damage": "2d6+5",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 1,
+    "handedness": "One-Handed",
+    "properties": "",
+    "range": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!TioHf4T9hBWUpAbA"
+}

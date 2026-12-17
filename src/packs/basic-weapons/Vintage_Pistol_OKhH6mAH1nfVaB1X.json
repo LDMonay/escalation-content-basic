@@ -1,0 +1,44 @@
+{
+  "_id": "OKhH6mAH1nfVaB1X",
+  "name": "Vintage Pistol",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Pistol, Vintage",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "1d12+15",
+    "armorMultiplier": 1,
+    "attackBonus": -1,
+    "armorPenetration": 1,
+    "handedness": "One-Handed",
+    "properties": "Reliable, Reload 2, Recoil 4",
+    "keyProperties": {
+      "recoil": 4
+    },
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!OKhH6mAH1nfVaB1X"
+}

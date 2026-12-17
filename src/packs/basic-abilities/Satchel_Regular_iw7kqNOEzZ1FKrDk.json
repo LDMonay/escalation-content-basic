@@ -1,0 +1,32 @@
+{
+  "_id": "iw7kqNOEzZ1FKrDk",
+  "name": "Satchel Regular",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You do not suffer any speed penalty for carrying a satchel.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!iw7kqNOEzZ1FKrDk"
+}

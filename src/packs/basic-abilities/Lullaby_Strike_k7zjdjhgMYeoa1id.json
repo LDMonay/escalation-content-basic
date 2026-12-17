@@ -1,0 +1,38 @@
+{
+  "_id": "k7zjdjhgMYeoa1id",
+  "name": "Lullaby Strike",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Upon inflicting Tranq tokens to an enemy, or by spending 1 power as a reaction when hitting an enemy with an attack, you may trigger one of the enemy's existing Tranq tokens (Deals its level as damage and removes it).</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "Reaction",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Shared Delusions — Once per combat or by spending 1 power, as a reaction to an ally within Range 6 hitting an enemy with an attack, trigger one of the enemy's existing Tranq tokens.",
+        "pointCost": 60,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!k7zjdjhgMYeoa1id"
+}

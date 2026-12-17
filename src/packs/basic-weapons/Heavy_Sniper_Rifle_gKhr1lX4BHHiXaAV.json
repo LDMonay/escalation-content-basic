@@ -1,0 +1,44 @@
+{
+  "_id": "gKhr1lX4BHHiXaAV",
+  "name": "Heavy Sniper Rifle",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Sniper",
+    "ignoreCost": false,
+    "pointCost": 450,
+    "powerCost": 0,
+    "capacity": {
+      "value": 5,
+      "max": 5,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "1d12+30",
+    "armorMultiplier": 1,
+    "attackBonus": -2,
+    "armorPenetration": 8,
+    "handedness": "Two-Handed",
+    "properties": "Unstable 2, Recoil 4, Accurate 2",
+    "keyProperties": {
+      "recoil": 4
+    },
+    "range": 12,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!gKhr1lX4BHHiXaAV"
+}

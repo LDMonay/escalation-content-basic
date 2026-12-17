@@ -1,0 +1,72 @@
+{
+  "_id": "5yR4hOq18HccHJR3",
+  "name": "Morphine Shot",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Stabilizes, Set Vigor to 20, Applies 3 Dazzled 1. Targets ally. Syringe Ammo.</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "ZZFm5tJQPCD9BFZD",
+      "name": "Dazzled 1",
+      "img": "icons/svg/target.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.aim",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Lowers Aim by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 3,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 1000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknDazzled001"
+      },
+      "_key": "!items.effects!5yR4hOq18HccHJR3.ZZFm5tJQPCD9BFZD"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!5yR4hOq18HccHJR3"
+}

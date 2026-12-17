@@ -1,0 +1,43 @@
+{
+  "_id": "U3ROnpgY2478pdmw",
+  "name": "Buckshot Anchor",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p>Once per turn by spending 1 power, upon a unit moving using Skirmish within Range 2, attack that target with a wielded shotgun.</p>",
+    "tags": "Stim, Shotgun",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Double Barreled — Twice per turn",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Exclusion — Range 3",
+        "pointCost": 100,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!U3ROnpgY2478pdmw"
+}

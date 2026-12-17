@@ -1,0 +1,44 @@
+{
+  "_id": "9UpOB4gSi8HgLeQy",
+  "name": "Vintage Revolver",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Revolver, Vintage",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "powerCost": 0,
+    "capacity": {
+      "value": 3,
+      "max": 3,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "2d8+10",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 3,
+    "handedness": "One-Handed",
+    "properties": "Recoil 1, Reload 2",
+    "keyProperties": {
+      "recoil": 1
+    },
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!9UpOB4gSi8HgLeQy"
+}

@@ -1,0 +1,35 @@
+{
+  "_id": "Pu9Mnb5moROqjPjb",
+  "name": "Reactive Shield",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Shield",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "bark": null,
+    "benefitsDescription": "Handling One-Handed, Is destroyed after taking explosive damage",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 2
+      },
+      {
+        "armorType": "explosive",
+        "value": 10
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Pu9Mnb5moROqjPjb"
+}

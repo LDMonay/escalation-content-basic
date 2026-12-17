@@ -1,0 +1,85 @@
+{
+  "_id": "sC8sVnjLEIl9SkxX",
+  "name": "Smart Mine",
+  "type": "equipment",
+  "img": "icons/svg/explosion.svg",
+  "system": {
+    "description": "<p>As an action, set this on a square. (Prof 12, Def 0, HP 1)</p><p>When an enemy unit enters a square within Range 1, the mine triggers, dealing 3d6+20 explosive dmg over Burst 1 (Knockdown 12).</p><p>AWAR 10 Reveals the mine within Range 2. AWAR 13 Negates triggers.</p>",
+    "tags": "Trap",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "2Haz1qqdJ1l5l8w5",
+      "name": "Knocked Down",
+      "img": "systems/escalation/icons/Knocked Down.webp",
+      "type": "stance",
+      "system": {
+        "changes": [
+          {
+            "key": "system.profile.stanceBonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.aim",
+            "type": "subtract",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.melee",
+            "type": "subtract",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>Raises Profile by 2. Lowers Aim and Melee by 4.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "sort": 300000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.stances.ActiveEffect.ESCStnKnockDwn00"
+      },
+      "_key": "!items.effects!sC8sVnjLEIl9SkxX.2Haz1qqdJ1l5l8w5"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!sC8sVnjLEIl9SkxX"
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "8S1M0k7d4uQC68qX",
+  "name": "Wide Angle NVG",
+  "type": "equipment",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>While worn, no penalty in Obscurity, Penumbra or New Moon (outside), -2 accuracy and Awareness while in light.</p><p>Minor action to put on/off.</p>",
+    "tags": "Tool, Vision, Glasses",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!8S1M0k7d4uQC68qX"
+}

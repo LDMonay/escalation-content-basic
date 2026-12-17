@@ -1,0 +1,32 @@
+{
+  "_id": "soaBTIlmsvGIC4Zm",
+  "name": "Not Worth the Lead",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per round, as a free action, you attack with a pistol, you may do so even if the pistol is not handled.</p><p>Reload this ability by spending an action.</p>",
+    "tags": "Pistol",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "Free",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!soaBTIlmsvGIC4Zm"
+}

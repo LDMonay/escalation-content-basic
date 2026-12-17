@@ -1,0 +1,33 @@
+{
+  "_id": "ShAypffxcScBwMs3",
+  "name": "First-Aid Kit",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Heals 10 HP or Removes 1 Bleed. Targets ally.</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 40,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!ShAypffxcScBwMs3"
+}

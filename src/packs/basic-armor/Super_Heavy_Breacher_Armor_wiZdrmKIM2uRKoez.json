@@ -1,0 +1,89 @@
+{
+  "_id": "wiZdrmKIM2uRKoez",
+  "name": "Super Heavy Breacher Armor",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 400,
+    "bark": null,
+    "benefitsDescription": "-2 Speed, -3 Awareness, -1 Profile",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 5
+      },
+      {
+        "armorType": "ballistic",
+        "value": 6
+      },
+      {
+        "armorType": "explosive",
+        "value": 4
+      },
+      {
+        "armorType": "piercing",
+        "value": 4
+      },
+      {
+        "armorType": "blunt",
+        "value": 4
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "qHaxqb62yPRhzc3X",
+      "name": "Super Heavy Breacher Armor",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": -3,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.profile.miscBonus",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-2 Speed, -3 Awareness, -1 Profile</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!wiZdrmKIM2uRKoez.qHaxqb62yPRhzc3X"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!wiZdrmKIM2uRKoez"
+}

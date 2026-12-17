@@ -1,0 +1,34 @@
+{
+  "_id": "lJ4S5vCqslynHNuQ",
+  "name": "Hand Flare",
+  "type": "equipment",
+  "img": "icons/svg/light.svg",
+  "system": {
+    "description": "<p>Emits light in Burst 3 for 3 rounds. Can be thrown as a Thrown weapon with Range 4.</p>",
+    "tags": "Tool, Vision",
+    "ignoreCost": false,
+    "pointCost": 30,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!lJ4S5vCqslynHNuQ"
+}

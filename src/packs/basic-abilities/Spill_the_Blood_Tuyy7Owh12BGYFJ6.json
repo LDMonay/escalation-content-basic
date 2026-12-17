@@ -1,0 +1,32 @@
+{
+  "_id": "Tuyy7Owh12BGYFJ6",
+  "name": "Spill the Blood",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When you hit with a melee attack against a unit that has Bleed tokens, you may remove one such token and inflict the corresponding damage. You may not use this ability for Bleed tokens that the unit gained as a result of the attack (including from subsequent triggers).</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Tuyy7Owh12BGYFJ6"
+}

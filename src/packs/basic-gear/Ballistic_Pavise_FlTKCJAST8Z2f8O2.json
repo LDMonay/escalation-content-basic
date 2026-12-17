@@ -1,0 +1,62 @@
+{
+  "_id": "FlTKCJAST8Z2f8O2",
+  "name": "Ballistic Pavise",
+  "type": "equipment",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "<p>Handling One-Handed.</p><p>When deployed, this oversized shield serves as good cover. It is tall and large enough to be half cover for a standing unit and full cover for a crouching unit.</p><p>If shot through, the shield offers Armor All 2, and Ballistic/Explosive/Piercing 6. If attacked directly, it has 40 HP.</p><p>Deploy as an action. Undeploying costs two actions.</p><p>If the unit has Construction Lv.1+, deploying is a minor action and undeploying is an action.</p><p>-1 Speed while carried.</p>",
+    "tags": "Backpack, Deployable",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": true,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "pNJyESADHDRyYZKi",
+      "name": "Ballistic Pavise",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!FlTKCJAST8Z2f8O2.pNJyESADHDRyYZKi"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!FlTKCJAST8Z2f8O2"
+}

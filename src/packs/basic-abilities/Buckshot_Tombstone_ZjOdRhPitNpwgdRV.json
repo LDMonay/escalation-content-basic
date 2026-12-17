@@ -1,0 +1,38 @@
+{
+  "_id": "ZjOdRhPitNpwgdRV",
+  "name": "Buckshot Tombstone",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim</em></p><p>By spending 1 power, as an Opportunity, you may attack the Opportunity target with a wielded shotgun.</p>",
+    "tags": "Stim, Shotgun",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Flow — Ignore accumulated recoil for that attack. (The attack still generates recoil)",
+        "pointCost": 60,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!ZjOdRhPitNpwgdRV"
+}

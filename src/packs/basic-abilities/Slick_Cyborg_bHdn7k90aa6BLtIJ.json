@@ -1,0 +1,32 @@
+{
+  "_id": "bHdn7k90aa6BLtIJ",
+  "name": "Slick Cyborg",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>By spending two actions, you regain 1 power. You begin combat with a permanent Stealth 6 token.</p>",
+    "tags": "Cyborg",
+    "ignoreCost": true,
+    "pointCost": 0,
+    "actionsToUse": "2",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!bHdn7k90aa6BLtIJ"
+}

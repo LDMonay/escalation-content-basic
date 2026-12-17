@@ -1,0 +1,44 @@
+{
+  "_id": "BapX0kWuK7OIN0hb",
+  "name": "Light Sniper Rifle",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Sniper",
+    "ignoreCost": false,
+    "pointCost": 400,
+    "powerCost": 0,
+    "capacity": {
+      "value": 5,
+      "max": 5,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "1d12+25",
+    "armorMultiplier": 1,
+    "attackBonus": -1,
+    "armorPenetration": 6,
+    "handedness": "Two-Handed",
+    "properties": "Unstable 2, Reliable, Recoil 2, Accurate 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 11,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!BapX0kWuK7OIN0hb"
+}

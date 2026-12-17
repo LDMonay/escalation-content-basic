@@ -1,0 +1,41 @@
+{
+  "_id": "0MGUlc6OThcMX1bF",
+  "name": "Frag Grenade",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Grenade",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "6d6+10",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 1,
+    "handedness": "Grenade",
+    "properties": "Thrown, Burst 2",
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!0MGUlc6OThcMX1bF"
+}

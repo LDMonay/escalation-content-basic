@@ -1,0 +1,62 @@
+{
+  "_id": "ScDBeviXjG5IEAGL",
+  "name": "Jump Pack",
+  "type": "equipment",
+  "img": "icons/svg/jump.svg",
+  "system": {
+    "description": "<p>Once per round, as a minor action, move up to 10 squares in any direction.</p><p>You gain +6 to profile for the duration of the move and against any reaction attacks originating from using this item.</p><p>If you are prone or crouching when using this item, you take 20 damage and fail to move.</p><p>Unless you are Augmented, you take 20 damage on landing.</p><p>-2 Speed while worn. Loud.</p><p>Put on/off as an action.</p>",
+    "tags": "Backpack",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "f6oFyBHcvUfl5sRe",
+      "name": "Jump Pack",
+      "img": "icons/svg/jump.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-2 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!ScDBeviXjG5IEAGL.f6oFyBHcvUfl5sRe"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!ScDBeviXjG5IEAGL"
+}

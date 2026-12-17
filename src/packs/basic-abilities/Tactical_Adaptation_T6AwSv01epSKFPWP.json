@@ -1,0 +1,32 @@
+{
+  "_id": "T6AwSv01epSKFPWP",
+  "name": "Tactical Adaptation",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Psion or Leadership Lv.1</em></p><p>As an action or by spending 1 power, remove a positive token of level 2 or lower from an enemy unit within range 6.</p><p>You may only use this ability once per unit per turn.</p>",
+    "tags": "Psion",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!T6AwSv01epSKFPWP"
+}

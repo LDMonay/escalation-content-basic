@@ -1,0 +1,32 @@
+{
+  "_id": "KMwgNJALLbHidGyY",
+  "name": "Fire and Steel",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per combat or by spending 1 power, in reaction to landing an attack with a mounted bayonet, you may make a free ranged attack with the attached weapon against the same target, the weapon gains Recoil 2 for that attack. This attack does not trigger Opportunities. The penalties for firing in melee apply as usual.</p>",
+    "tags": "Bayonet",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "Reaction",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!KMwgNJALLbHidGyY"
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "Imqn1uF4xZl1nBRJ",
+  "name": "Smoke Grenade",
+  "type": "equipment",
+  "img": "icons/svg/explosion.svg",
+  "system": {
+    "description": "<p>In Area 2, deploy Smoke for 3 rounds. Can be thrown as a Thrown weapon with Range 6.</p>",
+    "tags": "Grenade",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Imqn1uF4xZl1nBRJ"
+}

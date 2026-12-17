@@ -1,0 +1,39 @@
+{
+  "_id": "C6Cdv0BMGYue8lnL",
+  "name": "Light Demo Suit",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "bark": null,
+    "benefitsDescription": "",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 2
+      },
+      {
+        "armorType": "explosive",
+        "value": 10
+      },
+      {
+        "armorType": "fire",
+        "value": 5
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!C6Cdv0BMGYue8lnL"
+}

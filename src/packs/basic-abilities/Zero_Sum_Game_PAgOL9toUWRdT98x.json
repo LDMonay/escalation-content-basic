@@ -1,0 +1,32 @@
+{
+  "_id": "PAgOL9toUWRdT98x",
+  "name": "Zero Sum Game",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per combat or by spending 1 power, upon being inflicted a number of negative tokens by an enemy, you may instead remove the same number of positive token of the same or higher level and negate the effect. This ability only applies to temporary tokens.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "Reaction",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!PAgOL9toUWRdT98x"
+}

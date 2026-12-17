@@ -1,0 +1,32 @@
+{
+  "_id": "2yogsxMkYp2hpc1F",
+  "name": "Jump Implants",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You avoid 2 squares worth of falling damage.</p><p>In addition, you may use Jump Packs without taking damage on landings, even if unaugmented.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!2yogsxMkYp2hpc1F"
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "UprTqaIoKLsLg8DE",
+  "name": "Entrenching Tool",
+  "type": "equipment",
+  "img": "icons/svg/item-bag.svg",
+  "system": {
+    "description": "<p>Your Construction skill level is increased by 1 for the purpose of making trenches and foxholes.</p>",
+    "tags": "Tool",
+    "ignoreCost": false,
+    "pointCost": 50,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!UprTqaIoKLsLg8DE"
+}

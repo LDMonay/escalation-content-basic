@@ -1,0 +1,33 @@
+{
+  "_id": "rnL4o2Bwgk7wSUVG",
+  "name": "Triplicatium Ampoule",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Removes 1 Toxic, Bleed and Rad. Targets ally. Syringe Ammo</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "2",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!rnL4o2Bwgk7wSUVG"
+}

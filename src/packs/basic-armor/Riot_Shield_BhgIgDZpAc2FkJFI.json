@@ -1,0 +1,63 @@
+{
+  "_id": "BhgIgDZpAc2FkJFI",
+  "name": "Riot Shield",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Shield",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "bark": null,
+    "benefitsDescription": "Handling One-Handed, -2 Speed",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 2
+      },
+      {
+        "armorType": "ballistic",
+        "value": 2
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "oGcBsQz0wpuGE1qe",
+      "name": "Riot Shield",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -2,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-2 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!BhgIgDZpAc2FkJFI.oGcBsQz0wpuGE1qe"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!BhgIgDZpAc2FkJFI"
+}

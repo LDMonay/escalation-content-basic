@@ -1,0 +1,32 @@
+{
+  "_id": "71QgAujZ5RVLM0Yn",
+  "name": "Bold Moves",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>During your turn, you have +4 Profile</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 180,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!71QgAujZ5RVLM0Yn"
+}

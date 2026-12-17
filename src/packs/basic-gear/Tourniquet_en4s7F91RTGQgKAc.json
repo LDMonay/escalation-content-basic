@@ -1,0 +1,72 @@
+{
+  "_id": "en4s7F91RTGQgKAc",
+  "name": "Tourniquet",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Removes 3 Bleed, Applies 1 Permanent Weak. Targets ally.</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 40,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "2arjiv7GuJtSr1P1",
+      "name": "Weak 1",
+      "img": "icons/svg/sword.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": true
+      },
+      "description": "<p>Lowers Melee by this effect's level, worsening melee attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 400000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-permanent.ActiveEffect.ESCPrmWeak000001"
+      },
+      "_key": "!items.effects!en4s7F91RTGQgKAc.2arjiv7GuJtSr1P1"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!en4s7F91RTGQgKAc"
+}

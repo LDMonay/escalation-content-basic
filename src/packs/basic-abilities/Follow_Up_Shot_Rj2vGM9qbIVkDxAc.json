@@ -1,0 +1,32 @@
+{
+  "_id": "Rj2vGM9qbIVkDxAc",
+  "name": "Follow Up Shot",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When making a ranged attack at a target with Concealment, if you have already successfully hit that target this turn, you ignore Concealment for this attack.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Rj2vGM9qbIVkDxAc"
+}

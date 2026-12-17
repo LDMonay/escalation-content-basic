@@ -1,0 +1,34 @@
+{
+  "_id": "5JxjIeigJuoBeM1t",
+  "name": "Handheld Trigger Jammer",
+  "type": "equipment",
+  "img": "icons/svg/cancel.svg",
+  "system": {
+    "description": "<p>Handling One-Handed.</p><p>As a minor action, reduce by 4 the save to negate trigger of a specific trap, alarm or detection mechanism until end of turn. (except primitive) This bonus does not stack.</p>",
+    "tags": "Tool",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": 3,
+      "max": 3,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!5JxjIeigJuoBeM1t"
+}

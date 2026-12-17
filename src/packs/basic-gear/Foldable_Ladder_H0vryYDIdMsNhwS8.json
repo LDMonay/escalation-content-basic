@@ -1,0 +1,62 @@
+{
+  "_id": "H0vryYDIdMsNhwS8",
+  "name": "Foldable Ladder",
+  "type": "equipment",
+  "img": "icons/svg/ladder.svg",
+  "system": {
+    "description": "<p>Handling Two-Handed.</p><p>When deployed, this ladder allows climbing up to three squares vertically.</p><p>Unfold and deploy as an action.</p><p>Undeploy and fold as an action.</p><p>-1 Speed while carried.</p>",
+    "tags": "Backpack, Deployable",
+    "ignoreCost": false,
+    "pointCost": 60,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "39ghBqCnFCKil7t4",
+      "name": "Foldable Ladder",
+      "img": "icons/svg/ladder.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!H0vryYDIdMsNhwS8.39ghBqCnFCKil7t4"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!H0vryYDIdMsNhwS8"
+}

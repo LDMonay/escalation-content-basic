@@ -1,0 +1,32 @@
+{
+  "_id": "B303FXHhoczw6YI6",
+  "name": "Onslaught",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per turn or by spending 1 power, upon killing a unit with a melee weapon, you regain an action.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 300,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!B303FXHhoczw6YI6"
+}

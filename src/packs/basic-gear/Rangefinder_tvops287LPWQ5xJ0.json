@@ -1,0 +1,34 @@
+{
+  "_id": "tvops287LPWQ5xJ0",
+  "name": "Rangefinder",
+  "type": "equipment",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>Handling One-Handed.</p><p>As an action, you may grant a +3 ranged accuracy bonus to an ally unit within Range 4. This bonus does not stack with aiming and is affected by the Precise property.</p><p>While handled, you gain the combat benefits of Vigilance Lv.1.</p>",
+    "tags": "Tool",
+    "ignoreCost": false,
+    "pointCost": 110,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!tvops287LPWQ5xJ0"
+}

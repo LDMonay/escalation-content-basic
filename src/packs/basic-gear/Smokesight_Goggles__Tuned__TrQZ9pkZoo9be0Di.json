@@ -1,0 +1,34 @@
+{
+  "_id": "TrQZ9pkZoo9be0Di",
+  "name": "Smokesight Goggles (Tuned)",
+  "type": "equipment",
+  "img": "icons/svg/eye.svg",
+  "system": {
+    "description": "<p>While worn, you ignore 2 squares of Smoke when determining concealment. You ignore up to 5 squares of Tuned Smoke, provided the tuning matches your goggles.</p><p>Minor action to put on/off.</p>",
+    "tags": "Glasses",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "Minor",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!TrQZ9pkZoo9be0Di"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "aOIlzBx4AhDFJYgC",
+  "name": "Ground Fracture",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Hematovore</em></p><p>As an action and by spending 1 power, create difficult terrain in Area 1 at up to Range 4.</p><p>This only works for hard terrain (such as concrete, stone, tiles, wood, etc), being ineffective in soft terrain (grass, dirt, sand, etc).</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "1",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!aOIlzBx4AhDFJYgC"
+}

@@ -1,0 +1,34 @@
+{
+  "_id": "qz51l5PNvGGL6t26",
+  "name": "Comm Jammer",
+  "type": "equipment",
+  "img": "icons/svg/sound-off.svg",
+  "system": {
+    "description": "<p>Jams communications equipment on a unit within Range 8 for the duration of a combat or scene.</p>",
+    "tags": "Tool",
+    "ignoreCost": false,
+    "pointCost": 50,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!qz51l5PNvGGL6t26"
+}

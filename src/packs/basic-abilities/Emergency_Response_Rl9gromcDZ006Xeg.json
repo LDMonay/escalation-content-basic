@@ -1,0 +1,71 @@
+{
+  "_id": "Rl9gromcDZ006Xeg",
+  "name": "Emergency Response",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>You may use this ability at the very start of your turn. If you do, you gain an Evasive 2 token. However, you cannot make any hostile actions during your turn. This includes setting up traps and other indirect or delayed ways to harm.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "Hy2hODAUCgcncfr5",
+      "name": "Evasive 2",
+      "img": "icons/svg/invisible.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.profile.miscBonus",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Profile by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 4700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknEvasive002"
+      },
+      "_key": "!items.effects!Rl9gromcDZ006Xeg.Hy2hODAUCgcncfr5"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!Rl9gromcDZ006Xeg"
+}

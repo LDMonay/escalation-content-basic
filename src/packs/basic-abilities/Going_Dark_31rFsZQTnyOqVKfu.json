@@ -1,0 +1,32 @@
+{
+  "_id": "31rFsZQTnyOqVKfu",
+  "name": "Going Dark",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Stim or Cyborg</em></p><p>By spending an action and one power, you gain Stealth 6.</p>",
+    "tags": "Stim, Cyborg",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "1",
+    "powerCost": 1,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!31rFsZQTnyOqVKfu"
+}

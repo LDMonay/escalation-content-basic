@@ -1,0 +1,34 @@
+{
+  "_id": "GTw6KTgDVVXSXSJ2",
+  "name": "Heat Alarm",
+  "type": "equipment",
+  "img": "icons/svg/sound.svg",
+  "system": {
+    "description": "<p>As an action, set this on a square. (Prof 14, Def 0, HP 1)</p><p>When a unit with Stealth or Cloaked enters a square within Range 4, the trap triggers and the unit becomes revealed.</p><p>AWAR 11 Reveals the Alarm within Range 5. AWAR 14 Negates triggers.</p>",
+    "tags": "Trap",
+    "ignoreCost": false,
+    "pointCost": 80,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!GTw6KTgDVVXSXSJ2"
+}

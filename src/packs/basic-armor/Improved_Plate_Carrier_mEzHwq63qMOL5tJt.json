@@ -1,0 +1,43 @@
+{
+  "_id": "mEzHwq63qMOL5tJt",
+  "name": "Improved Plate Carrier",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 350,
+    "bark": null,
+    "benefitsDescription": "",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 3
+      },
+      {
+        "armorType": "ballistic",
+        "value": 5
+      },
+      {
+        "armorType": "explosive",
+        "value": 4
+      },
+      {
+        "armorType": "piercing",
+        "value": 3
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!mEzHwq63qMOL5tJt"
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "gijIuJfl2cHup6Bk",
+  "name": "Plate Carrier",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "bark": null,
+    "benefitsDescription": "",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 2
+      },
+      {
+        "armorType": "ballistic",
+        "value": 5
+      },
+      {
+        "armorType": "explosive",
+        "value": 2
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!gijIuJfl2cHup6Bk"
+}

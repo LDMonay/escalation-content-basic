@@ -1,0 +1,44 @@
+{
+  "_id": "DMIbq1nrFwu6HgC5",
+  "name": "Double Barreled Shotgun",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Shotgun",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "1d10+15",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 0,
+    "handedness": "Two-Handed",
+    "properties": "Scatter, Reliable, Recoil 2",
+    "keyProperties": {
+      "recoil": 2
+    },
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!DMIbq1nrFwu6HgC5"
+}

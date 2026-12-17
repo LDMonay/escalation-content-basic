@@ -1,0 +1,114 @@
+{
+    "id": "escalation-content-basic",
+    "title": "ESCALATION : Basic Content",
+    "description": "Compendium content (weapons, armor, gear, abilities, unit templates and actors) for the ESCALATION : Locked & Loaded system.",
+    "version": "0.1.0",
+    "authors": [
+        {
+            "name": "Mantis"
+        }
+    ],
+    "compatibility": {
+        "minimum": "14",
+        "verified": "14",
+        "maximum": "14"
+    },
+    "relationships": {
+        "systems": [
+            {
+                "id": "escalation",
+                "type": "system",
+                "compatibility": {
+                    "minimum": "0.89",
+                    "verified": "0.89"
+                }
+            }
+        ]
+    },
+    "packs": [
+        {
+            "name": "basic-weapons",
+            "label": "Weapons",
+            "path": "packs/basic-weapons",
+            "type": "Item",
+            "system": "escalation",
+            "ownership": {
+                "PLAYER": "NONE",
+                "ASSISTANT": "OWNER"
+            }
+        },
+        {
+            "name": "basic-armor",
+            "label": "Armor",
+            "path": "packs/basic-armor",
+            "type": "Item",
+            "system": "escalation",
+            "ownership": {
+                "PLAYER": "NONE",
+                "ASSISTANT": "OWNER"
+            }
+        },
+        {
+            "name": "basic-gear",
+            "label": "Gear",
+            "path": "packs/basic-gear",
+            "type": "Item",
+            "system": "escalation",
+            "ownership": {
+                "PLAYER": "NONE",
+                "ASSISTANT": "OWNER"
+            }
+        },
+        {
+            "name": "basic-abilities",
+            "label": "Abilities",
+            "path": "packs/basic-abilities",
+            "type": "Item",
+            "system": "escalation",
+            "ownership": {
+                "PLAYER": "NONE",
+                "ASSISTANT": "OWNER"
+            }
+        },
+        {
+            "name": "basic-unit-templates",
+            "label": "Unit Templates",
+            "path": "packs/basic-unit-templates",
+            "type": "Item",
+            "system": "escalation",
+            "ownership": {
+                "PLAYER": "NONE",
+                "ASSISTANT": "OWNER"
+            }
+        },
+        {
+            "name": "basic-actors",
+            "label": "Actors",
+            "path": "packs/basic-actors",
+            "type": "Actor",
+            "system": "escalation",
+            "ownership": {
+                "PLAYER": "NONE",
+                "ASSISTANT": "OWNER"
+            }
+        }
+    ],
+    "packFolders": [
+        {
+            "name": "Basic Content",
+            "sorting": "m",
+            "color": "#4a7f8c",
+            "packs": [
+                "basic-weapons",
+                "basic-armor",
+                "basic-gear",
+                "basic-abilities",
+                "basic-unit-templates",
+                "basic-actors"
+            ]
+        }
+    ],
+    "url": "https://github.com/LDMonay/escalation-content-basic",
+    "manifest": "https://github.com/LDMonay/escalation-content-basic/releases/latest/download/module.json",
+    "download": "https://github.com/LDMonay/escalation-content-basic/releases/download/v0.1.0/module.zip"
+}

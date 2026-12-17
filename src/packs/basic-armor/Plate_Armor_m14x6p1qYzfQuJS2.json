@@ -1,0 +1,71 @@
+{
+  "_id": "m14x6p1qYzfQuJS2",
+  "name": "Plate Armor",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "bark": null,
+    "benefitsDescription": "-3 Awareness",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 2
+      },
+      {
+        "armorType": "blunt",
+        "value": 6
+      },
+      {
+        "armorType": "slashing",
+        "value": 6
+      },
+      {
+        "armorType": "piercing",
+        "value": 6
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "WPtwnByO3B38hKm5",
+      "name": "Plate Armor",
+      "img": "icons/svg/shield.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.awareness.value",
+            "type": "add",
+            "value": -3,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-3 Awareness</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!m14x6p1qYzfQuJS2.WPtwnByO3B38hKm5"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!m14x6p1qYzfQuJS2"
+}

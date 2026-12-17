@@ -1,0 +1,79 @@
+{
+  "_id": "KZj38SXVuc8pQEH1",
+  "name": "H-Cig",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Stims gain a number of Vim 1 tokens equal to the amount of Permanent Dull tokens you have + 1. Targets self</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 60,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 4,
+      "max": 4,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "SCqAMdDOoOJs1yAt",
+      "name": "Vim 1",
+      "img": "icons/svg/lightning.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.power.max",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.power.value",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Raises current and maximum Power by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 1300000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknVim0000001"
+      },
+      "_key": "!items.effects!KZj38SXVuc8pQEH1.SCqAMdDOoOJs1yAt"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!KZj38SXVuc8pQEH1"
+}

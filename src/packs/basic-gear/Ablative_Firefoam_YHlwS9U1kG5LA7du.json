@@ -1,0 +1,33 @@
+{
+  "_id": "YHlwS9U1kG5LA7du",
+  "name": "Ablative Firefoam",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Upon gaining Burn tokens, Removes 2 Burn. Targets self.</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 60,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!YHlwS9U1kG5LA7du"
+}

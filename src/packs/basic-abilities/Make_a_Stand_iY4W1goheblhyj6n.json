@@ -1,0 +1,32 @@
+{
+  "_id": "iY4W1goheblhyj6n",
+  "name": "Make a Stand",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Bullet Deflection</em></p><p>When in Bullet Deflection stance, once per turn, your first use of the reaction granted by this ability does not cost power.</p><p>Furthermore, if a ranged attack would pass through any adjacent square, you may make a reaction, granting the +3 Profile bonus to the target of that attack.</p>",
+    "tags": "Stim, Stance",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!iY4W1goheblhyj6n"
+}

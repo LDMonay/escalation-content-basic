@@ -1,0 +1,158 @@
+{
+  "_id": "PUzvrdyISFIhoNpc",
+  "name": "Fired Up",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>While burning (having any amount or level of Burn tokens), successful melee attacks inflict a Burn token of a type that you have. (AWAR 10 Negates)</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Sticky — AWAR 13 Negates instead of 10.",
+        "pointCost": 100,
+        "enabled": false
+      },
+      {
+        "benefit": "More Fire — Inflict 2 Burn tokens of a type that you have instead. AWAR X-3 Reduces the effect to 1 token.",
+        "pointCost": 100,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "NBJdCxp4yEqIrQPY",
+      "name": "Burn 10",
+      "img": "icons/svg/fire.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 10,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 400000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBurn000010"
+      },
+      "_key": "!items.effects!PUzvrdyISFIhoNpc.NBJdCxp4yEqIrQPY"
+    },
+    {
+      "_id": "yXj1f4c3FmviyHdo",
+      "name": "Burn 20",
+      "img": "icons/svg/fire.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 20,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 500000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBurn000020"
+      },
+      "_key": "!items.effects!PUzvrdyISFIhoNpc.yXj1f4c3FmviyHdo"
+    },
+    {
+      "_id": "U4Epxrg7fGHoAlwi",
+      "name": "Burn 30",
+      "img": "icons/svg/fire.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 30,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 600000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBurn000030"
+      },
+      "_key": "!items.effects!PUzvrdyISFIhoNpc.U4Epxrg7fGHoAlwi"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!PUzvrdyISFIhoNpc"
+}

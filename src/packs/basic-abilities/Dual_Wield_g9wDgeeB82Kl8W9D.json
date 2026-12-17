@@ -1,0 +1,53 @@
+{
+  "_id": "g9wDgeeB82Kl8W9D",
+  "name": "Dual Wield",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When using the wield minor action, you may wield/unwield two one-handed weapons.</p><p>You may use two weapons at the same time for greater effect but lower accuracy. The two weapons used must be both unjammed, handled and identical. They are, in effect, merged as a new weapon. Stack damage, MULT, Recoil property, Reload property and any additional cost to fire (such as power). For actions to attack, range, damage type and other properties, the dual wield version matches the base weapon except for Atk. Bonus which suffers a -2 penalty to its existing value.</p><p>If the weapon has Swift Reload, its dual wielded version loses that property. The weapon gains Reload 1 if it does not have it. (If the weapon had Swift Reload, do not add Reload)</p><p>In cases where ammo is unsynchronized between the two weapons, their capacity deplete independently. Weapons may be reloaded as their dual wield version or independently. In case a dual wielded attack causes a jam, both weapons jam. They may thereafter be unjammed at the same time using the dual wielded version.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 160,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Steady Hands — The -2 Atk Bonus penalty no longer applies.",
+        "pointCost": 60,
+        "enabled": false
+      },
+      {
+        "benefit": "Strong Wrists — Recoil no longer stacks.",
+        "pointCost": 60,
+        "enabled": false
+      },
+      {
+        "benefit": "Serious Stride — The Skirmish property now stacks.",
+        "pointCost": 60,
+        "enabled": false
+      },
+      {
+        "benefit": "Stylish Reloads — The Reload property no longer stacks and isn't gained. Swift Reload is no longer lost.",
+        "pointCost": 60,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!g9wDgeeB82Kl8W9D"
+}

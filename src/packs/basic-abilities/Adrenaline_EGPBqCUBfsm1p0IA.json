@@ -1,0 +1,32 @@
+{
+  "_id": "EGPBqCUBfsm1p0IA",
+  "name": "Adrenaline",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Move up to half your speed (rounded down)</p><p>You start combat with no uses of this ability. (Must be reloaded first as an action)</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 0,
+      "max": 2,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!EGPBqCUBfsm1p0IA"
+}

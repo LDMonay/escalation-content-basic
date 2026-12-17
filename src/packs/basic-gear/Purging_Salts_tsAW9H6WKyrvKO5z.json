@@ -1,0 +1,34 @@
+{
+  "_id": "tsAW9H6WKyrvKO5z",
+  "name": "Purging Salts",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>Reload: Action.</p><p>As an action, remove all Toxic tokens. The unit takes damage equal to each different level of token removed. Targets ally.</p><p>(Example: For a unit with 3 Toxic 10 and 2 Toxic 20, they take 10 and 20 damage and remove all the tokens.)</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!tsAW9H6WKyrvKO5z"
+}

@@ -1,0 +1,41 @@
+{
+  "_id": "qmgHYMMdEqjgPGi7",
+  "name": "Light Pistol",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Pistol",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "powerCost": 0,
+    "capacity": {
+      "value": 5,
+      "max": 5,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "3d6+10",
+    "armorMultiplier": 3,
+    "attackBonus": 1,
+    "armorPenetration": 2,
+    "handedness": "One-Handed",
+    "properties": "Reliable",
+    "range": 5,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!qmgHYMMdEqjgPGi7"
+}

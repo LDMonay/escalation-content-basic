@@ -1,0 +1,32 @@
+{
+  "_id": "mIX46mo3WukPpKac",
+  "name": "Dragon's Breath",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Dragonslayer</em></p><p>When using the Dragonslayer ability, instead of a melee attack, you may immediately make a 'Dragon's Breath' ranged attack.</p><p>Dragon's Breath: 1d10+10 Fire damage; Atk Bonus +1; Mult 1; Range 4; Reliable, MaxRange 6</p><p>That attack inflicts the removed tokens, with the same save as Dragonslayer.</p>",
+    "tags": "Stim, Psion",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!mIX46mo3WukPpKac"
+}

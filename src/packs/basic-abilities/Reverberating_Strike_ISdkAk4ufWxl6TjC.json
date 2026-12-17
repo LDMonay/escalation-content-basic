@@ -1,0 +1,220 @@
+{
+  "_id": "ISdkAk4ufWxl6TjC",
+  "name": "Reverberating Strike",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Regenerator</em></p><p>As an action or as a free action by spending 1 power, empower your next melee attack this turn.</p><p>If that attack hits, inflict Dazed 1 (AWAR 11 Negates).</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "1",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Broken Stomach — In addition to Dazed, inflict Toxic 10 (GRIT 11 Negates)",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Torn Muscles — In addition to Dazed, inflict Weak 2 (AWAR 11 Negates)",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Stirred Synapses — In addition to Dazed, inflict Vulnerable 2 (MORALE 11 Negates)",
+        "pointCost": 50,
+        "enabled": false
+      },
+      {
+        "benefit": "Quick Recovery — Uses become 1/1, Reload minor action.",
+        "pointCost": 50,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [
+    {
+      "_id": "wMCiQ2UIThyIPMq6",
+      "name": "Dazed 1",
+      "img": "icons/svg/daze.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.actions",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Removes actions per turn equal to this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 4000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknDazed00001"
+      },
+      "_key": "!items.effects!ISdkAk4ufWxl6TjC.wMCiQ2UIThyIPMq6"
+    },
+    {
+      "_id": "bOsBr5Vz9aJCNp6O",
+      "name": "Toxic 10",
+      "img": "icons/svg/poison.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 10,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotToxic00010"
+      },
+      "_key": "!items.effects!ISdkAk4ufWxl6TjC.bOsBr5Vz9aJCNp6O"
+    },
+    {
+      "_id": "ZT4YhFghN3CIv5kY",
+      "name": "Weak 2",
+      "img": "icons/svg/sword.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Lowers Melee by this effect's level, worsening melee attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 500000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknWeak000002"
+      },
+      "_key": "!items.effects!ISdkAk4ufWxl6TjC.ZT4YhFghN3CIv5kY"
+    },
+    {
+      "_id": "dCaMPqVtEImUYwX0",
+      "name": "Vulnerable 2",
+      "img": "icons/svg/holy-shield.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.saves.grit.value",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.awareness.value",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.saves.morale.value",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Lowers Grit, Awareness and Morale saves by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 3500000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknVulnerab02"
+      },
+      "_key": "!items.effects!ISdkAk4ufWxl6TjC.dCaMPqVtEImUYwX0"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!ISdkAk4ufWxl6TjC"
+}

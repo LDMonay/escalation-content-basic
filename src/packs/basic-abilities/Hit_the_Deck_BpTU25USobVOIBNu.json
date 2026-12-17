@@ -1,0 +1,83 @@
+{
+  "_id": "BpTU25USobVOIBNu",
+  "name": "Hit the Deck",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Upon being targeted by a Burst effect, you may become Knocked Down, if you do, you only suffer from half of the effect. If you cannot become Knocked Down (due to already being knocked down or by some other ability), you cannot use this ability.</p>",
+    "tags": "Stance",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "aknOfYgVulQYp2Eo",
+      "name": "Knocked Down",
+      "img": "systems/escalation/icons/Knocked Down.webp",
+      "type": "stance",
+      "system": {
+        "changes": [
+          {
+            "key": "system.profile.stanceBonus",
+            "type": "add",
+            "value": 2,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.aim",
+            "type": "subtract",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.melee",
+            "type": "subtract",
+            "value": 4,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>Raises Profile by 2. Lowers Aim and Melee by 4.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": null,
+        "units": "seconds",
+        "expiry": null,
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "showIcon": 1,
+      "sort": 300000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.stances.ActiveEffect.ESCStnKnockDwn00"
+      },
+      "_key": "!items.effects!BpTU25USobVOIBNu.aknOfYgVulQYp2Eo"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!BpTU25USobVOIBNu"
+}

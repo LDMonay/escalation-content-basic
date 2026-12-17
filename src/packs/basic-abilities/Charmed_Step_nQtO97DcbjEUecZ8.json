@@ -1,0 +1,78 @@
+{
+  "_id": "nQtO97DcbjEUecZ8",
+  "name": "Charmed Step",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per combat, upon triggering a trap or mine by moving upon it or its trigger area. You may instead return to the square you just exited and give up any other squares of movement that might have been available to you for that move. The trap or mine is not triggered as if the move never occured. You gain a Suppress 3 token.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "xbHkEKlk93iAH4i3",
+      "name": "Suppress 3",
+      "img": "icons/svg/combat.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          },
+          {
+            "key": "system.aim",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 3,
+        "permanent": false
+      },
+      "description": "<p>Lowers Melee and Aim by this effect's level, worsening both attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 3000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknSuppress03"
+      },
+      "_key": "!items.effects!nQtO97DcbjEUecZ8.xbHkEKlk93iAH4i3"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!nQtO97DcbjEUecZ8"
+}

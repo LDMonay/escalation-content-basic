@@ -1,0 +1,44 @@
+{
+  "_id": "eZkhfhua1UMovNEc",
+  "name": "Heavy Revolver",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Revolver",
+    "ignoreCost": false,
+    "pointCost": 200,
+    "powerCost": 0,
+    "capacity": {
+      "value": 3,
+      "max": 3,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "ballistic",
+    "damage": "2d8+15",
+    "armorMultiplier": 2,
+    "attackBonus": 0,
+    "armorPenetration": 5,
+    "handedness": "One-Handed",
+    "properties": "Recoil 3, Reload 2",
+    "keyProperties": {
+      "recoil": 3
+    },
+    "range": 6,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!eZkhfhua1UMovNEc"
+}

@@ -1,0 +1,39 @@
+{
+  "_id": "QinYvOijoTgaFLSI",
+  "name": "Ballistic Vest",
+  "type": "armor",
+  "img": "icons/svg/shield.svg",
+  "system": {
+    "description": "",
+    "tags": "Body",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "bark": null,
+    "benefitsDescription": "",
+    "armorBonuses": [
+      {
+        "armorType": "all",
+        "value": 2
+      },
+      {
+        "armorType": "ballistic",
+        "value": 3
+      },
+      {
+        "armorType": "piercing",
+        "value": 2
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!QinYvOijoTgaFLSI"
+}

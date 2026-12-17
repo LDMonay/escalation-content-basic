@@ -1,0 +1,80 @@
+{
+  "_id": "ckewkQn94AxFHKOe",
+  "name": "Flechette Grenade",
+  "type": "weapon",
+  "img": "icons/svg/target.svg",
+  "system": {
+    "description": "",
+    "tags": "Grenade",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "weaponType": "ranged",
+    "damageType": "piercing",
+    "damage": "6d6",
+    "armorMultiplier": 1,
+    "attackBonus": 0,
+    "armorPenetration": 4,
+    "handedness": "Grenade",
+    "properties": "Thrown, Burst 2, Inflict 2 Bleed 10 (Awar 12)",
+    "range": 4,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "yEaqYzCP3aOpYQQD",
+      "name": "Bleed 10",
+      "img": "icons/svg/blood.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "damage",
+            "type": "custom",
+            "value": "-@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 10,
+        "permanent": false
+      },
+      "description": "<p>Deals damage equal to this effect's level at the end of the unit's turn.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 2,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 100000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-dot.ActiveEffect.ESCDotBleed00010"
+      },
+      "_key": "!items.effects!ckewkQn94AxFHKOe.yEaqYzCP3aOpYQQD"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!ckewkQn94AxFHKOe"
+}

@@ -1,0 +1,32 @@
+{
+  "_id": "O97sbqZIFpk8k5GK",
+  "name": "Regenerative Grit",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p><em>Requires Regenerator and True Grit</em></p><p>Upon the True Grit ability being used, you trigger all your Regen tokens.</p><p>Upon eating a corpse, instead of regaining power, you may regain the use of the True Grit ability for this combat.</p>",
+    "tags": "Hematovore",
+    "ignoreCost": false,
+    "pointCost": 220,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!O97sbqZIFpk8k5GK"
+}

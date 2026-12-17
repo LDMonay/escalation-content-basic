@@ -1,0 +1,71 @@
+{
+  "_id": "MlIjFePubPAHYMO3",
+  "name": "Lead Enthusiast",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>Once per combat or by spending 1 power, you may inflict a Pinned token to the target of a machine gun attack (regardless of if that attack hit or not). Before the target becomes pinned, they may immediately move up to 2 squares.</p>",
+    "tags": "MG",
+    "ignoreCost": false,
+    "pointCost": 100,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [
+    {
+      "_id": "MGpQSxqS9r76Pek0",
+      "name": "Pinned",
+      "img": "icons/svg/net.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "override",
+            "value": 0,
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": false
+      },
+      "description": "<p>Speed is set to 0. The unit cannot move.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 5200000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknPinned0000"
+      },
+      "_key": "!items.effects!MlIjFePubPAHYMO3.MGpQSxqS9r76Pek0"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!MlIjFePubPAHYMO3"
+}

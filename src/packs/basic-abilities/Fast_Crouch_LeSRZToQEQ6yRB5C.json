@@ -1,0 +1,32 @@
+{
+  "_id": "LeSRZToQEQ6yRB5C",
+  "name": "Fast Crouch",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>While in a Crouching stance, you no longer have any speed penalty.</p>",
+    "tags": "Stance",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": []
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!LeSRZToQEQ6yRB5C"
+}

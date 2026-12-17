@@ -1,0 +1,43 @@
+{
+  "_id": "8Je2pPUMb5rBAKOO",
+  "name": "This is fine",
+  "type": "ability",
+  "img": "icons/svg/upgrade.svg",
+  "system": {
+    "description": "<p>When you have at least two types of DoT tokens (For example, Bleed and Burn), when these tokens trigger at the end of turn, you may have one DoT token stack not trigger (it is not removed).</p><p>Positive DoT tokens (like Regen) are not considered.</p>",
+    "tags": "",
+    "ignoreCost": false,
+    "pointCost": 150,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": null,
+      "max": null,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "extras": [
+      {
+        "benefit": "Deal with it — Instead of types, this also works for two different DoT tokens (for example, Bleed 10 and Bleed 20).",
+        "pointCost": 80,
+        "enabled": false
+      },
+      {
+        "benefit": "Little endian — If the chosen non-triggering token is equal or lower in level to another DoT token that does trigger, the non-triggering token is removed in addition to not applying its damage.",
+        "pointCost": 80,
+        "enabled": false
+      }
+    ]
+  },
+  "effects": [],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!8Je2pPUMb5rBAKOO"
+}

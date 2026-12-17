@@ -1,0 +1,72 @@
+{
+  "_id": "AyzeMX5v4Fu8Sv6S",
+  "name": "Auto-Defib",
+  "type": "equipment",
+  "img": "icons/svg/heal.svg",
+  "system": {
+    "description": "<p>If the unit would be killed, it becomes unconscious instead, and gains 1 Permanent Weak.</p>",
+    "tags": "Medical",
+    "ignoreCost": false,
+    "pointCost": 120,
+    "actionsToUse": "",
+    "powerCost": 0,
+    "capacity": {
+      "value": 1,
+      "max": 1,
+      "restoreOnly": true
+    },
+    "bark": null,
+    "ready": false,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "ITFuKOBJUlwlrPeP",
+      "name": "Weak 1",
+      "img": "icons/svg/sword.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.melee",
+            "type": "subtract",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 1,
+        "permanent": true
+      },
+      "description": "<p>Lowers Melee by this effect's level, worsening melee attacks and Defense.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#e04a4a",
+      "showIcon": 2,
+      "sort": 400000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens-permanent.ActiveEffect.ESCPrmWeak000001"
+      },
+      "_key": "!items.effects!AyzeMX5v4Fu8Sv6S.ITFuKOBJUlwlrPeP"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!AyzeMX5v4Fu8Sv6S"
+}

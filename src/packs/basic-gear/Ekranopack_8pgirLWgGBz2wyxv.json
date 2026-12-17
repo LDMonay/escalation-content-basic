@@ -1,0 +1,138 @@
+{
+  "_id": "8pgirLWgGBz2wyxv",
+  "name": "Ekranopack",
+  "type": "equipment",
+  "img": "icons/svg/wingfoot.svg",
+  "system": {
+    "description": "<p>Reload: Action.</p><p>As a free action, activate the Ekranopack to glide a small distance above ground (less than a square) until the start of your next turn, you gain a Haste 2 and Evasive 2 token. You may land as a free action that does not cost any uses, and may continue gliding as a reaction at the start of your turn (gaining the token again).</p><p>While gliding, you ignore unstable and slowing terrain and do not trigger any ground activated traps (such as mines that rely on weight).</p><p>You cannot be crouching or prone while gliding.</p><p>If knocked down, you take 10 damage.</p><p>-1 Speed while worn. Loud.</p><p>Put on/off as an action.</p>",
+    "tags": "Backpack",
+    "ignoreCost": false,
+    "pointCost": 250,
+    "actionsToUse": "Free",
+    "powerCost": 0,
+    "capacity": {
+      "value": 2,
+      "max": 2,
+      "restoreOnly": false
+    },
+    "bark": null,
+    "handling": false,
+    "requireHandling": true,
+    "jammed": false
+  },
+  "effects": [
+    {
+      "_id": "3pZ9hazBq7sqwJxK",
+      "name": "Ekranopack",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "standard",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": -1,
+            "phase": "initial",
+            "priority": null
+          }
+        ]
+      },
+      "description": "<p>-1 Speed</p>",
+      "disabled": false,
+      "transfer": true,
+      "duration": {},
+      "statuses": [],
+      "origin": null,
+      "tint": "#ffffff",
+      "sort": 0,
+      "flags": {},
+      "_key": "!items.effects!8pgirLWgGBz2wyxv.3pZ9hazBq7sqwJxK"
+    },
+    {
+      "_id": "4GFUKfkSlngIEqkR",
+      "name": "Haste 2",
+      "img": "icons/svg/wingfoot.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.speed",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Speed by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 2000000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknHaste00002"
+      },
+      "_key": "!items.effects!8pgirLWgGBz2wyxv.4GFUKfkSlngIEqkR"
+    },
+    {
+      "_id": "gmucg035jLcZJAr9",
+      "name": "Evasive 2",
+      "img": "icons/svg/invisible.svg",
+      "type": "token",
+      "system": {
+        "changes": [
+          {
+            "key": "system.profile.miscBonus",
+            "type": "add",
+            "value": "@effectiveLevel",
+            "phase": "initial",
+            "priority": null
+          }
+        ],
+        "level": 2,
+        "permanent": false
+      },
+      "description": "<p>Raises Profile by this effect's level.</p>",
+      "disabled": false,
+      "transfer": false,
+      "duration": {
+        "value": 1,
+        "units": "rounds",
+        "expiry": "turnStart",
+        "expired": false
+      },
+      "statuses": [],
+      "origin": null,
+      "tint": "#4caf50",
+      "showIcon": 2,
+      "sort": 4700000,
+      "flags": {},
+      "_stats": {
+        "compendiumSource": "Compendium.escalation.tokens.ActiveEffect.ESCTknEvasive002"
+      },
+      "_key": "!items.effects!8pgirLWgGBz2wyxv.gmucg035jLcZJAr9"
+    }
+  ],
+  "folder": null,
+  "sort": 0,
+  "ownership": {
+    "default": 0
+  },
+  "flags": {},
+  "_stats": {
+    "systemId": "escalation"
+  },
+  "_key": "!items!8pgirLWgGBz2wyxv"
+}
