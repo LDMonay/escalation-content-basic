@@ -4,7 +4,7 @@
   "type": "equipment",
   "img": "icons/svg/sword.svg",
   "system": {
-    "description": "<p>Once per round when handling a melee weapon, the next attack with that weapon inflicts 1 Bleed 10 token.</p>",
+    "description": "<p>Once per round upon handling a melee weapon, the next attack with that weapon inflicts 1 Bleed 10 token.</p>",
     "tags": "Tool, Melee",
     "ignoreCost": false,
     "pointCost": 100,

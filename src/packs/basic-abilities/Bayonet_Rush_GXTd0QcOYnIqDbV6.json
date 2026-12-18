@@ -4,7 +4,7 @@
   "type": "ability",
   "img": "icons/svg/upgrade.svg",
   "system": {
-    "description": "<p>When making an attack with a ranged weapon with mounted bayonet, if the attack target is within Range 4, your next bayonet attack this turn gains Skirmishing 3. Furthermore, the attack has +1 accuracy against the ranged target.</p>",
+    "description": "<p>When making an attack with a ranged weapon with mounted bayonet, if the attack target is within Range 4, your next bayonet attack this turn gains Skirmish 3. Furthermore, the attack has +1 accuracy against the ranged target.</p>",
     "tags": "Bayonet",
     "ignoreCost": false,
     "pointCost": 100,
@@ -18,7 +18,7 @@
     "bark": null,
     "extras": [
       {
-        "benefit": "Extended Range — Range 5, Skirmishing 4 instead of Range 4 and Skirmishing 3.",
+        "benefit": "Extended Range — Range 5, Skirmish 4 instead of Range 4 and Skirmish 3.",
         "pointCost": 50,
         "enabled": false
       },
